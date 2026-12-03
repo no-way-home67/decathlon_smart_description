@@ -1,31 +1,14 @@
 {
   "name": "decathlon-smart-description",
   "private": true,
-  "version": "0.1.0",
-  "type": "module",
+  "workspaces": [
+    "apps/web"
+  ],
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
-    "preview": "vite preview",
-    "lint": "eslint .",
-    "typecheck": "tsc -b --pretty"
-  },
-  "dependencies": {
-    "@vitejs/plugin-react": "latest",
-    "react": "latest",
-    "react-dom": "latest",
-    "vite": "latest"
-  },
-  "devDependencies": {
-    "@eslint/js": "latest",
-    "@types/node": "latest",
-    "@types/react": "latest",
-    "@types/react-dom": "latest",
-    "eslint": "latest",
-    "eslint-plugin-react-hooks": "latest",
-    "eslint-plugin-react-refresh": "latest",
-    "globals": "latest",
-    "typescript": "latest",
-    "typescript-eslint": "latest"
+    "dev": "npm run dev --workspace @smart-description/web",
+    "build": "npm run build --workspace @smart-description/web",
+    "preview": "npm run preview --workspace @smart-description/web",
+    "lint": "npm run lint --workspace @smart-description/web",
+    "typecheck": "npm run typecheck --workspace @smart-description/web"
   }
 }

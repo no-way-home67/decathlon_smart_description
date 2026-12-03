@@ -7,3 +7,11 @@ coverage/
 *.tsbuildinfo
 .DS_Store
 Thumbs.db
+data/*
+!data/chaussettes.json
+!data/velo.json
+!data/README.md
+__pycache__/
+.pytest_cache/
+.venv/
+*.py[cod]

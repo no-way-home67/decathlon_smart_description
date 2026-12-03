@@ -1,53 +1,153 @@
-# Description Produit Caméléon
+# Decathlon Smart Description
 
-Starter React + TypeScript pour le défi Decathlon Smart Description. La page s'adapte à deux produits contrastés — des chaussettes de sport et un vélo gravel — à partir des fichiers JSON fournis.
+**An adaptive product experience that changes according to the product and the needs of the user.**
 
-## Démarrer
+A hackathon project for Decathlon that explores intelligent product descriptions and dynamic interfaces.
 
-Prérequis : Node.js 20.19+ ou 22.12+.
+A pair of sports socks and a technical gravel bike should not have the same product page!
 
-```sh
+## Features
+
+- Adaptive product pages for sports socks and a gravel bike.
+- Product information based on the supplied JSON data.
+- Product-specific images, specifications, and benefits.
+- Simplified reading mode.
+- FastAPI backend for product data and health checks.
+- AI-powered explanations and recommendations (planned).
+
+## Tech Stack
+
+- **Frontend:** React, TypeScript, Vite
+- **Backend:** Python, FastAPI, Pydantic
+- **Data:** JSON
+- **Infrastructure:** Docker, Docker Compose, Qdrant
+- **Testing:** Pytest, ESLint, TypeScript
+
+## Architecture
+
+The project is organized as a monorepo with two main applications:
+
+- `apps/web`: React frontend.
+- `apps/api`: FastAPI backend.
+
+Product data is stored in JSON files inside `data/`.
+
+The frontend currently uses its own product presentation data. Frontend-to-backend integration is planned.
+
+## Project Structure
+
+```text
+├── apps/
+│   ├── web/                    # Frontend (e.g., Next.js, React, Vue)
+│   │   ├── src/
+│   │   ├── public/
+│   │   └── package.json
+│   └── api/                    # Backend & AI Engine (e.g., FastAPI, Flask)
+│       ├── app/
+│       │   ├── api/            # Route handlers / endpoints
+│       │   ├── core/           # Config, security, environment setup
+│       │   ├── models/         # Pydantic schemas & database models
+│       │   ├── services/       # Business logic & AI orchestration
+│       │   │   ├── llm/        # Prompt templates, chains, agent logic
+│       │   │   └── rag/        # Embeddings, vector DB queries, chunking
+│       │   └── main.py         # App entry point
+│       ├── tests/
+│       └── pyproject.toml      # Python dependencies (uv or Poetry)
+├── data/                       # Local datasets, raw documents (gitignored)
+├── notebooks/                  # Jupyter notebooks for AI prototyping
+├── scripts/                    # Automation (e.g., data ingestion, DB seeding)
+├── docker-compose.yml          # Local orchestration (Web + API + Vector DB)
+└── README.md
+```
+
+## Getting Started
+
+### Requirements
+
+- Node.js 22.12+
+- Python 3.12+
+- Docker and Docker Compose
+
+### Run with Docker
+
+```bash
+git clone https://github.com/no-way-home67/decathlon_smart_description.git
+
+cd decathlon_smart_description
+
+docker compose up --build
+```
+
+### Available Services
+
+| Service | URL |
+|---|---|
+| Frontend | http://localhost:4173 |
+| Backend API | http://localhost:8000 |
+| API Documentation | http://localhost:8000/docs |
+| Health Check | http://localhost:8000/api/health |
+| Product Catalog | http://localhost:8000/api/v1/products |
+| Qdrant | http://localhost:6333/dashboard |
+
+To stop the services:
+
+```bash
+docker compose down
+```
+
+### Run Locally
+
+**Frontend:**
+
+```bash
 npm ci
 npm run dev
 ```
 
-Commandes utiles :
+**Backend (macOS/Linux):**
 
-| Commande | Utilité |
-| --- | --- |
-| `npm run dev` | Lancer le serveur de développement |
-| `npm run build` | Vérifier les types et générer la version de production |
-| `npm run typecheck` | Vérifier TypeScript |
-| `npm run lint` | Vérifier les règles ESLint |
-| `npm run preview` | Prévisualiser la version de production |
+```bash
+python3 -m venv apps/api/.venv
 
-## Architecture
+apps/api/.venv/bin/pip install -e "apps/api[dev]"
 
-```text
-src/
-  components/          Composants d'interface réutilisables
-  data/                Accès aux données produit source
-  features/product/    Présentation et logique métier de la fiche produit
-  styles.css           Styles globaux, responsive et accessibilité
-  App.tsx              Composition de l'application
-  main.tsx             Point d'entrée React
-chaussettes.json       Données source du produit chaussettes
-velo.json              Données source du vélo gravel
+apps/api/.venv/bin/uvicorn app.main:app --app-dir apps/api --reload
 ```
 
-Les JSON d'origine restent à la racine pour ne pas modifier les données fournies. Les composants consomment une vue produit typée afin de garder la présentation indépendante de la structure complète du catalogue.
+**Backend (Windows):**
 
-## Travailler en équipe
+```powershell
+python -m venv apps\api\.venv
 
-1. Récupérer `main` avant de commencer : `git pull origin main`.
-2. Créer une branche par évolution : `git switch -c feat/nom-court`.
-3. Lancer `npm run lint` et `npm run build` avant d'ouvrir une pull request.
-4. Ouvrir une pull request vers `main` et demander une relecture avant la fusion.
-5. Ne pas commiter `node_modules`, `dist` ou les fichiers `.env`.
+apps\api\.venv\Scripts\python.exe -m pip install -e "apps\api[dev]"
 
-## Pistes d'évolution
+apps\api\.venv\Scripts\python.exe -m uvicorn app.main:app --app-dir apps\api --reload
+```
 
-- Ajouter des produits dans `src/data/products.ts` et choisir leur expérience de présentation.
-- Développer des modules dédiés : guide des tailles, accessoires adaptés, réparabilité et Seconde Vie.
-- Ajouter des préférences accessibles (lecture simplifiée, taille de texte, audio) sans imposer un parcours unique.
-- Intégrer un moteur de personnalisation derrière une interface de service, sans exposer de clé d'API dans le navigateur.
+## API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/health` | Check API status |
+| GET | `/api/v1/products` | List products |
+| GET | `/api/v1/products/{product_id}` | Get product details |
+
+Interactive documentation: http://localhost:8000/docs
+
+## Development
+
+**Frontend checks:**
+
+```bash
+npm run lint
+npm run typecheck
+npm run build
+```
+
+**Backend tests:**
+
+```bash
+apps/api/.venv/bin/python -m pytest apps/api/tests
+```
+
+**One product. Different needs. One adaptive experience.**

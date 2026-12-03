@@ -1,5 +1,5 @@
-import socksData from "../../chaussettes.json";
-import gravelData from "../../velo.json";
+import socksData from "../../../../data/chaussettes.json";
+import gravelData from "../../../../data/velo.json";
 
 export type ProductId = "socks" | "gravel";
 export type ProductData = typeof socksData | typeof gravelData;
