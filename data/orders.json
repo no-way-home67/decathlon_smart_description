@@ -1,0 +1,314 @@
+[
+  {
+    "id": "seed-order-001",
+    "order_number": "SEED-ORDER-001",
+    "session_id": "seed-order-session-001",
+    "user_id": "seed-user-001",
+    "status": "confirmed",
+    "simulated": true,
+    "items": [
+      {
+        "product_id": "socks",
+        "product_name": "Chaussettes de sport hautes rs 100",
+        "variant_id": "234aa880-a2b5-4a13-8987-87dccd4d47de",
+        "variant_label": "35/38",
+        "sku_code": "2388245",
+        "quantity": 3,
+        "unit_price": "3.79",
+        "line_total": "11.37",
+        "currency": "EUR",
+        "image_url": "https://contents.mediadecathlon.com/p1789916/k$72113458523d23bcc008f6c2f662d1d0/picture.jpg"
+      }
+    ],
+    "subtotal": "11.37",
+    "total": "11.37",
+    "currency": "EUR",
+    "created_at": "2026-11-04T18:00:00+00:00"
+  },
+  {
+    "id": "seed-order-002",
+    "order_number": "SEED-ORDER-002",
+    "session_id": "seed-order-session-002",
+    "user_id": "seed-user-002",
+    "status": "delivered",
+    "simulated": true,
+    "items": [
+      {
+        "product_id": "gravel",
+        "product_name": "Vélo gravel SRAM Apex 1x12v, GRVL AF Beige",
+        "variant_id": "96b1cb5f-71ac-4510-bf59-b64327909ae9",
+        "variant_label": "S",
+        "sku_code": "4661269",
+        "quantity": 1,
+        "unit_price": "1149.99",
+        "line_total": "1149.99",
+        "currency": "EUR",
+        "image_url": "https://contents.mediadecathlon.com/p2833332/k$59cd136a58efffe050be170c2b7f0cf5/picture.jpg"
+      }
+    ],
+    "subtotal": "1149.99",
+    "total": "1149.99",
+    "currency": "EUR",
+    "created_at": "2026-11-05T18:00:00+00:00"
+  },
+  {
+    "id": "seed-order-003",
+    "order_number": "SEED-ORDER-003",
+    "session_id": "seed-order-session-003",
+    "user_id": "seed-user-003",
+    "status": "delivered",
+    "simulated": true,
+    "items": [
+      {
+        "product_id": "socks",
+        "product_name": "Chaussettes de sport hautes rs 100",
+        "variant_id": "955bfd1b-64ac-4e72-b62e-d878ef36ad63",
+        "variant_label": "35/38",
+        "sku_code": "4819793",
+        "quantity": 2,
+        "unit_price": "3.99",
+        "line_total": "7.98",
+        "currency": "EUR",
+        "image_url": "https://contents.mediadecathlon.com/p1789916/k$72113458523d23bcc008f6c2f662d1d0/picture.jpg"
+      }
+    ],
+    "subtotal": "7.98",
+    "total": "7.98",
+    "currency": "EUR",
+    "created_at": "2026-11-06T18:00:00+00:00"
+  },
+  {
+    "id": "seed-order-004",
+    "order_number": "SEED-ORDER-004",
+    "session_id": "seed-order-session-004",
+    "user_id": "seed-user-006",
+    "status": "confirmed",
+    "simulated": true,
+    "items": [
+      {
+        "product_id": "gravel",
+        "product_name": "Vélo gravel SRAM Apex 1x12v, GRVL AF Beige",
+        "variant_id": "2c93cce7-8b58-44ac-986b-de65f9549884",
+        "variant_label": "L",
+        "sku_code": "4661271",
+        "quantity": 2,
+        "unit_price": "1149.99",
+        "line_total": "2299.98",
+        "currency": "EUR",
+        "image_url": "https://contents.mediadecathlon.com/p2833332/k$59cd136a58efffe050be170c2b7f0cf5/picture.jpg"
+      }
+    ],
+    "subtotal": "2299.98",
+    "total": "2299.98",
+    "currency": "EUR",
+    "created_at": "2026-11-07T18:00:00+00:00"
+  },
+  {
+    "id": "seed-order-005",
+    "order_number": "SEED-ORDER-005",
+    "session_id": "seed-order-session-005",
+    "user_id": "seed-user-008",
+    "status": "cancelled",
+    "simulated": true,
+    "items": [
+      {
+        "product_id": "socks",
+        "product_name": "Chaussettes de sport hautes rs 100",
+        "variant_id": "06ef35ee-5668-415a-85e4-fdc523b19311",
+        "variant_label": "43/46",
+        "sku_code": "4819795",
+        "quantity": 1,
+        "unit_price": "3.99",
+        "line_total": "3.99",
+        "currency": "EUR",
+        "image_url": "https://contents.mediadecathlon.com/p1789916/k$72113458523d23bcc008f6c2f662d1d0/picture.jpg"
+      }
+    ],
+    "subtotal": "3.99",
+    "total": "3.99",
+    "currency": "EUR",
+    "created_at": "2026-11-08T18:00:00+00:00"
+  },
+  {
+    "id": "seed-order-006",
+    "order_number": "SEED-ORDER-006",
+    "session_id": "seed-order-session-006",
+    "user_id": "seed-user-004",
+    "status": "delivered",
+    "simulated": true,
+    "items": [
+      {
+        "product_id": "gravel",
+        "product_name": "Vélo gravel SRAM Apex 1x12v, GRVL AF Beige",
+        "variant_id": "f14f518d-fab6-483e-b928-52f0e48f098d",
+        "variant_label": "XXL",
+        "sku_code": "4661273",
+        "quantity": 1,
+        "unit_price": "1149.99",
+        "line_total": "1149.99",
+        "currency": "EUR",
+        "image_url": "https://contents.mediadecathlon.com/p2833332/k$59cd136a58efffe050be170c2b7f0cf5/picture.jpg"
+      }
+    ],
+    "subtotal": "1149.99",
+    "total": "1149.99",
+    "currency": "EUR",
+    "created_at": "2026-11-09T18:00:00+00:00"
+  },
+  {
+    "id": "seed-order-007",
+    "order_number": "SEED-ORDER-007",
+    "session_id": "seed-order-session-007",
+    "user_id": "seed-user-005",
+    "status": "confirmed",
+    "simulated": true,
+    "items": [
+      {
+        "product_id": "socks",
+        "product_name": "Chaussettes de sport hautes rs 100",
+        "variant_id": "a457ed18-df62-4ff1-bd23-586517fdfca0",
+        "variant_label": "39/42",
+        "sku_code": "4819791",
+        "quantity": 4,
+        "unit_price": "3.99",
+        "line_total": "15.96",
+        "currency": "EUR",
+        "image_url": "https://contents.mediadecathlon.com/p1789916/k$72113458523d23bcc008f6c2f662d1d0/picture.jpg"
+      }
+    ],
+    "subtotal": "15.96",
+    "total": "15.96",
+    "currency": "EUR",
+    "created_at": "2026-11-10T18:00:00+00:00"
+  },
+  {
+    "id": "seed-order-008",
+    "order_number": "SEED-ORDER-008",
+    "session_id": "seed-order-session-008",
+    "user_id": "seed-user-007",
+    "status": "cancelled",
+    "simulated": true,
+    "items": [
+      {
+        "product_id": "gravel",
+        "product_name": "Vélo gravel SRAM Apex 1x12v, GRVL AF Beige",
+        "variant_id": "96b1cb5f-71ac-4510-bf59-b64327909ae9",
+        "variant_label": "S",
+        "sku_code": "4661269",
+        "quantity": 1,
+        "unit_price": "1149.99",
+        "line_total": "1149.99",
+        "currency": "EUR",
+        "image_url": "https://contents.mediadecathlon.com/p2833332/k$59cd136a58efffe050be170c2b7f0cf5/picture.jpg"
+      }
+    ],
+    "subtotal": "1149.99",
+    "total": "1149.99",
+    "currency": "EUR",
+    "created_at": "2026-11-11T18:00:00+00:00"
+  },
+  {
+    "id": "seed-order-009",
+    "order_number": "SEED-ORDER-009",
+    "session_id": "seed-order-session-009",
+    "user_id": "seed-user-009",
+    "status": "delivered",
+    "simulated": true,
+    "items": [
+      {
+        "product_id": "socks",
+        "product_name": "Chaussettes de sport hautes rs 100",
+        "variant_id": "234aa880-a2b5-4a13-8987-87dccd4d47de",
+        "variant_label": "35/38",
+        "sku_code": "2388245",
+        "quantity": 2,
+        "unit_price": "3.79",
+        "line_total": "7.58",
+        "currency": "EUR",
+        "image_url": "https://contents.mediadecathlon.com/p1789916/k$72113458523d23bcc008f6c2f662d1d0/picture.jpg"
+      }
+    ],
+    "subtotal": "7.58",
+    "total": "7.58",
+    "currency": "EUR",
+    "created_at": "2026-11-12T18:00:00+00:00"
+  },
+  {
+    "id": "seed-order-010",
+    "order_number": "SEED-ORDER-010",
+    "session_id": "seed-order-session-010",
+    "user_id": "seed-user-010",
+    "status": "confirmed",
+    "simulated": true,
+    "items": [
+      {
+        "product_id": "gravel",
+        "product_name": "Vélo gravel SRAM Apex 1x12v, GRVL AF Beige",
+        "variant_id": "2c93cce7-8b58-44ac-986b-de65f9549884",
+        "variant_label": "L",
+        "sku_code": "4661271",
+        "quantity": 1,
+        "unit_price": "1149.99",
+        "line_total": "1149.99",
+        "currency": "EUR",
+        "image_url": "https://contents.mediadecathlon.com/p2833332/k$59cd136a58efffe050be170c2b7f0cf5/picture.jpg"
+      }
+    ],
+    "subtotal": "1149.99",
+    "total": "1149.99",
+    "currency": "EUR",
+    "created_at": "2026-11-13T18:00:00+00:00"
+  },
+  {
+    "id": "seed-order-011",
+    "order_number": "SEED-ORDER-011",
+    "session_id": "seed-order-session-011",
+    "user_id": "seed-user-011",
+    "status": "delivered",
+    "simulated": true,
+    "items": [
+      {
+        "product_id": "socks",
+        "product_name": "Chaussettes de sport hautes rs 100",
+        "variant_id": "955bfd1b-64ac-4e72-b62e-d878ef36ad63",
+        "variant_label": "35/38",
+        "sku_code": "4819793",
+        "quantity": 1,
+        "unit_price": "3.99",
+        "line_total": "3.99",
+        "currency": "EUR",
+        "image_url": "https://contents.mediadecathlon.com/p1789916/k$72113458523d23bcc008f6c2f662d1d0/picture.jpg"
+      }
+    ],
+    "subtotal": "3.99",
+    "total": "3.99",
+    "currency": "EUR",
+    "created_at": "2026-11-14T18:00:00+00:00"
+  },
+  {
+    "id": "seed-order-012",
+    "order_number": "SEED-ORDER-012",
+    "session_id": "seed-order-session-012",
+    "user_id": "seed-user-012",
+    "status": "confirmed",
+    "simulated": true,
+    "items": [
+      {
+        "product_id": "gravel",
+        "product_name": "Vélo gravel SRAM Apex 1x12v, GRVL AF Beige",
+        "variant_id": "f14f518d-fab6-483e-b928-52f0e48f098d",
+        "variant_label": "XXL",
+        "sku_code": "4661273",
+        "quantity": 2,
+        "unit_price": "1149.99",
+        "line_total": "2299.98",
+        "currency": "EUR",
+        "image_url": "https://contents.mediadecathlon.com/p2833332/k$59cd136a58efffe050be170c2b7f0cf5/picture.jpg"
+      }
+    ],
+    "subtotal": "2299.98",
+    "total": "2299.98",
+    "currency": "EUR",
+    "created_at": "2026-11-15T18:00:00+00:00"
+  }
+]

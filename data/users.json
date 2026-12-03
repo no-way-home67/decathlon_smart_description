@@ -1,0 +1,290 @@
+[
+  {
+    "id": "seed-user-001",
+    "first_name": "Camille",
+    "last_name": "Martin",
+    "email": "camille.martin@example.com",
+    "preferred_language": "fr",
+    "experience_level": "beginner",
+    "sport": "running",
+    "goals": [
+      "comfort",
+      "progress"
+    ],
+    "interests": [
+      "running",
+      "outdoor"
+    ],
+    "accessibility": {
+      "simplified_reading": true,
+      "audio_descriptions": false,
+      "text_scale": "default"
+    },
+    "created_at": "2026-08-06T18:00:00+00:00",
+    "updated_at": "2026-08-06T18:00:00+00:00"
+  },
+  {
+    "id": "seed-user-002",
+    "first_name": "Alex",
+    "last_name": "Bernard",
+    "email": "alex.bernard@example.com",
+    "preferred_language": "fr",
+    "experience_level": "intermediate",
+    "sport": "cycling",
+    "goals": [
+      "comfort",
+      "progress"
+    ],
+    "interests": [
+      "cycling",
+      "outdoor"
+    ],
+    "accessibility": {
+      "simplified_reading": false,
+      "audio_descriptions": false,
+      "text_scale": "default"
+    },
+    "created_at": "2026-08-07T18:00:00+00:00",
+    "updated_at": "2026-08-07T18:00:00+00:00"
+  },
+  {
+    "id": "seed-user-003",
+    "first_name": "Lina",
+    "last_name": "Petit",
+    "email": "lina.petit@example.com",
+    "preferred_language": "fr",
+    "experience_level": "expert",
+    "sport": "cycling",
+    "goals": [
+      "comfort",
+      "progress"
+    ],
+    "interests": [
+      "cycling",
+      "outdoor"
+    ],
+    "accessibility": {
+      "simplified_reading": false,
+      "audio_descriptions": false,
+      "text_scale": "default"
+    },
+    "created_at": "2026-08-08T18:00:00+00:00",
+    "updated_at": "2026-08-08T18:00:00+00:00"
+  },
+  {
+    "id": "seed-user-004",
+    "first_name": "Noah",
+    "last_name": "Robert",
+    "email": "noah.robert@example.com",
+    "preferred_language": "fr",
+    "experience_level": "beginner",
+    "sport": "hiking",
+    "goals": [
+      "comfort",
+      "progress"
+    ],
+    "interests": [
+      "hiking",
+      "outdoor"
+    ],
+    "accessibility": {
+      "simplified_reading": false,
+      "audio_descriptions": false,
+      "text_scale": "default"
+    },
+    "created_at": "2026-08-09T18:00:00+00:00",
+    "updated_at": "2026-08-09T18:00:00+00:00"
+  },
+  {
+    "id": "seed-user-005",
+    "first_name": "Maya",
+    "last_name": "Richard",
+    "email": "maya.richard@example.com",
+    "preferred_language": "fr",
+    "experience_level": "intermediate",
+    "sport": "running",
+    "goals": [
+      "comfort",
+      "progress"
+    ],
+    "interests": [
+      "running",
+      "outdoor"
+    ],
+    "accessibility": {
+      "simplified_reading": false,
+      "audio_descriptions": false,
+      "text_scale": "default"
+    },
+    "created_at": "2026-08-10T18:00:00+00:00",
+    "updated_at": "2026-08-10T18:00:00+00:00"
+  },
+  {
+    "id": "seed-user-006",
+    "first_name": "Eli",
+    "last_name": "Durand",
+    "email": "eli.durand@example.com",
+    "preferred_language": "fr",
+    "experience_level": "expert",
+    "sport": "gravel",
+    "goals": [
+      "comfort",
+      "progress"
+    ],
+    "interests": [
+      "gravel",
+      "outdoor"
+    ],
+    "accessibility": {
+      "simplified_reading": false,
+      "audio_descriptions": false,
+      "text_scale": "default"
+    },
+    "created_at": "2026-08-11T18:00:00+00:00",
+    "updated_at": "2026-08-11T18:00:00+00:00"
+  },
+  {
+    "id": "seed-user-007",
+    "first_name": "Ines",
+    "last_name": "Moreau",
+    "email": "ines.moreau@example.com",
+    "preferred_language": "fr",
+    "experience_level": "beginner",
+    "sport": "fitness",
+    "goals": [
+      "comfort",
+      "progress"
+    ],
+    "interests": [
+      "fitness",
+      "outdoor"
+    ],
+    "accessibility": {
+      "simplified_reading": false,
+      "audio_descriptions": false,
+      "text_scale": "default"
+    },
+    "created_at": "2026-08-12T18:00:00+00:00",
+    "updated_at": "2026-08-12T18:00:00+00:00"
+  },
+  {
+    "id": "seed-user-008",
+    "first_name": "Leo",
+    "last_name": "Simon",
+    "email": "leo.simon@example.com",
+    "preferred_language": "fr",
+    "experience_level": "intermediate",
+    "sport": "cycling",
+    "goals": [
+      "comfort",
+      "progress"
+    ],
+    "interests": [
+      "cycling",
+      "outdoor"
+    ],
+    "accessibility": {
+      "simplified_reading": false,
+      "audio_descriptions": false,
+      "text_scale": "default"
+    },
+    "created_at": "2026-08-13T18:00:00+00:00",
+    "updated_at": "2026-08-13T18:00:00+00:00"
+  },
+  {
+    "id": "seed-user-009",
+    "first_name": "Jade",
+    "last_name": "Leroy",
+    "email": "jade.leroy@example.com",
+    "preferred_language": "fr",
+    "experience_level": "beginner",
+    "sport": "running",
+    "goals": [
+      "comfort",
+      "progress"
+    ],
+    "interests": [
+      "running",
+      "outdoor"
+    ],
+    "accessibility": {
+      "simplified_reading": false,
+      "audio_descriptions": false,
+      "text_scale": "default"
+    },
+    "created_at": "2026-08-14T18:00:00+00:00",
+    "updated_at": "2026-08-14T18:00:00+00:00"
+  },
+  {
+    "id": "seed-user-010",
+    "first_name": "Adam",
+    "last_name": "Roux",
+    "email": "adam.roux@example.com",
+    "preferred_language": "fr",
+    "experience_level": "intermediate",
+    "sport": "hiking",
+    "goals": [
+      "comfort",
+      "progress"
+    ],
+    "interests": [
+      "hiking",
+      "outdoor"
+    ],
+    "accessibility": {
+      "simplified_reading": false,
+      "audio_descriptions": false,
+      "text_scale": "default"
+    },
+    "created_at": "2026-08-15T18:00:00+00:00",
+    "updated_at": "2026-08-15T18:00:00+00:00"
+  },
+  {
+    "id": "seed-user-011",
+    "first_name": "Sarah",
+    "last_name": "Vincent",
+    "email": "sarah.vincent@example.com",
+    "preferred_language": "fr",
+    "experience_level": "expert",
+    "sport": "cycling",
+    "goals": [
+      "comfort",
+      "progress"
+    ],
+    "interests": [
+      "cycling",
+      "outdoor"
+    ],
+    "accessibility": {
+      "simplified_reading": false,
+      "audio_descriptions": false,
+      "text_scale": "default"
+    },
+    "created_at": "2026-08-16T18:00:00+00:00",
+    "updated_at": "2026-08-16T18:00:00+00:00"
+  },
+  {
+    "id": "seed-user-012",
+    "first_name": "Nils",
+    "last_name": "Fontaine",
+    "email": "nils.fontaine@example.com",
+    "preferred_language": "fr",
+    "experience_level": "intermediate",
+    "sport": "fitness",
+    "goals": [
+      "comfort",
+      "progress"
+    ],
+    "interests": [
+      "fitness",
+      "outdoor"
+    ],
+    "accessibility": {
+      "simplified_reading": false,
+      "audio_descriptions": false,
+      "text_scale": "default"
+    },
+    "created_at": "2026-08-17T18:00:00+00:00",
+    "updated_at": "2026-08-17T18:00:00+00:00"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "session_id": "sample-session-001",
+    "user_id": "seed-user-001",
+    "status": "active",
+    "items": [
+      {
+        "item_id": "sample-cart-001-item-001",
+        "product_id": "socks",
+        "variant_id": "5ad19411-8168-40f2-8243-28a6c5e23c21",
+        "quantity": 2
+      }
+    ],
+    "created_at": "2026-12-03T17:00:00+00:00",
+    "updated_at": "2026-12-03T17:00:00+00:00"
+  },
+  {
+    "session_id": "sample-session-002",
+    "user_id": "seed-user-002",
+    "status": "active",
+    "items": [
+      {
+        "item_id": "sample-cart-002-item-001",
+        "product_id": "gravel",
+        "variant_id": "92439f53-568a-4d73-882a-01160abf4f0a",
+        "quantity": 3
+      }
+    ],
+    "created_at": "2026-12-03T16:00:00+00:00",
+    "updated_at": "2026-12-03T16:00:00+00:00"
+  },
+  {
+    "session_id": "sample-session-003",
+    "user_id": "seed-user-003",
+    "status": "active",
+    "items": [
+      {
+        "item_id": "sample-cart-003-item-001",
+        "product_id": "socks",
+        "variant_id": "fedb08fd-045d-4ae8-802b-5f866763b8ea",
+        "quantity": 1
+      }
+    ],
+    "created_at": "2026-12-03T15:00:00+00:00",
+    "updated_at": "2026-12-03T15:00:00+00:00"
+  },
+  {
+    "session_id": "sample-session-004",
+    "user_id": "seed-user-004",
+    "status": "active",
+    "items": [
+      {
+        "item_id": "sample-cart-004-item-001",
+        "product_id": "gravel",
+        "variant_id": "651f5e74-6751-4dce-b9a9-0f07c02ad5be",
+        "quantity": 2
+      }
+    ],
+    "created_at": "2026-12-03T14:00:00+00:00",
+    "updated_at": "2026-12-03T14:00:00+00:00"
+  },
+  {
+    "session_id": "sample-session-005",
+    "user_id": "seed-user-005",
+    "status": "active",
+    "items": [
+      {
+        "item_id": "sample-cart-005-item-001",
+        "product_id": "socks",
+        "variant_id": "bfb93ccc-5178-42c8-b448-d0fb04ebe09c",
+        "quantity": 3
+      }
+    ],
+    "created_at": "2026-12-03T13:00:00+00:00",
+    "updated_at": "2026-12-03T13:00:00+00:00"
+  },
+  {
+    "session_id": "sample-session-006",
+    "user_id": "seed-user-006",
+    "status": "active",
+    "items": [
+      {
+        "item_id": "sample-cart-006-item-001",
+        "product_id": "gravel",
+        "variant_id": "7e2a685e-2a6b-4669-a387-6d4efe2663a3",
+        "quantity": 1
+      }
+    ],
+    "created_at": "2026-12-03T12:00:00+00:00",
+    "updated_at": "2026-12-03T12:00:00+00:00"
+  },
+  {
+    "session_id": "sample-session-007",
+    "user_id": "seed-user-007",
+    "status": "active",
+    "items": [
+      {
+        "item_id": "sample-cart-007-item-001",
+        "product_id": "socks",
+        "variant_id": "ce078d16-85e7-4e25-95ee-81b958aec8f7",
+        "quantity": 2
+      }
+    ],
+    "created_at": "2026-12-03T11:00:00+00:00",
+    "updated_at": "2026-12-03T11:00:00+00:00"
+  },
+  {
+    "session_id": "sample-session-008",
+    "user_id": "seed-user-008",
+    "status": "active",
+    "items": [
+      {
+        "item_id": "sample-cart-008-item-001",
+        "product_id": "gravel",
+        "variant_id": "92439f53-568a-4d73-882a-01160abf4f0a",
+        "quantity": 3
+      }
+    ],
+    "created_at": "2026-12-03T10:00:00+00:00",
+    "updated_at": "2026-12-03T10:00:00+00:00"
+  },
+  {
+    "session_id": "sample-session-009",
+    "user_id": "seed-user-009",
+    "status": "active",
+    "items": [
+      {
+        "item_id": "sample-cart-009-item-001",
+        "product_id": "socks",
+        "variant_id": "5ad19411-8168-40f2-8243-28a6c5e23c21",
+        "quantity": 1
+      }
+    ],
+    "created_at": "2026-12-03T09:00:00+00:00",
+    "updated_at": "2026-12-03T09:00:00+00:00"
+  },
+  {
+    "session_id": "sample-session-010",
+    "user_id": "seed-user-010",
+    "status": "active",
+    "items": [
+      {
+        "item_id": "sample-cart-010-item-001",
+        "product_id": "gravel",
+        "variant_id": "651f5e74-6751-4dce-b9a9-0f07c02ad5be",
+        "quantity": 2
+      }
+    ],
+    "created_at": "2026-12-03T08:00:00+00:00",
+    "updated_at": "2026-12-03T08:00:00+00:00"
+  },
+  {
+    "session_id": "sample-session-011",
+    "user_id": "seed-user-011",
+    "status": "active",
+    "items": [
+      {
+        "item_id": "sample-cart-011-item-001",
+        "product_id": "socks",
+        "variant_id": "fedb08fd-045d-4ae8-802b-5f866763b8ea",
+        "quantity": 3
+      }
+    ],
+    "created_at": "2026-12-03T07:00:00+00:00",
+    "updated_at": "2026-12-03T07:00:00+00:00"
+  },
+  {
+    "session_id": "sample-session-012",
+    "user_id": "seed-user-012",
+    "status": "active",
+    "items": [
+      {
+        "item_id": "sample-cart-012-item-001",
+        "product_id": "gravel",
+        "variant_id": "7e2a685e-2a6b-4669-a387-6d4efe2663a3",
+        "quantity": 1
+      }
+    ],
+    "created_at": "2026-12-03T06:00:00+00:00",
+    "updated_at": "2026-12-03T06:00:00+00:00"
+  }
+]

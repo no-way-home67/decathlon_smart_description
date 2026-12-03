@@ -6,7 +6,7 @@ COPY apps/web/package.json ./apps/web/package.json
 RUN npm ci
 
 COPY apps/web ./apps/web
-COPY data ./data
+COPY data/products ./data/products
 RUN npm run build --workspace @smart-description/web
 
 EXPOSE 4173
