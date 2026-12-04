@@ -1,3 +1,4 @@
+import os
 from collections.abc import AsyncGenerator
 from contextlib import asynccontextmanager
 
@@ -76,9 +77,14 @@ async def product_data_error_handler(
     )
 
 
+allowed_origins = ["http://localhost:4173", "http://localhost:5173"]
+web_origin = os.environ.get("WEB_ORIGIN", "").strip().rstrip("/")
+if web_origin:
+    allowed_origins.append(web_origin)
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:4173", "http://localhost:5173"],
+    allow_origins=allowed_origins,
     allow_credentials=True,
     allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE"],
     allow_headers=["*"],

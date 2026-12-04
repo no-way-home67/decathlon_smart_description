@@ -16,6 +16,7 @@
 - [Fonctionnalités clés](#fonctionnalités-clés)
 - [Architecture technique](#architecture-technique)
 - [Installation et démarrage](#installation-et-démarrage)
+- [Déploiement Render](#déploiement-render)
 - [Parcours de démonstration](#parcours-de-démonstration)
 - [Tests et vérification](#tests-et-vérification)
 - [Données, sécurité et limites connues](#données-sécurité-et-limites-connues)
@@ -122,6 +123,17 @@ docker compose up --build
 ```
 
 Lance l'API (`http://localhost:8000`) et le prototype statique `apps/web` (`http://localhost:4173`) avec montage du répertoire `data/`.
+
+---
+
+## Déploiement Render
+
+Le Blueprint [`render.yaml`](render.yaml) configure deux services sur la branche `ai-engine` : l'API FastAPI et le front statique Vite. Après avoir poussé cette branche, créez un Blueprint Render depuis le dépôt et vérifiez les deux services avant le premier déploiement.
+
+- Le front utilise `VITE_API_BASE_URL` pour appeler l'API Render ; le proxy Vite `/api` reste utilisé en local.
+- L'API autorise l'origine du front définie par `WEB_ORIGIN`.
+- `LLM_API_KEY` est volontairement déclaré `sync: false` : renseignez la clé dans les variables d'environnement Render, jamais dans le YAML ou le dépôt. Sans clé, l'API conserve son mode de repli déterministe.
+- Le plan gratuit ne fournit pas de stockage persistant pour les fichiers JSON modifiés à l'exécution ; les comptes, paniers et commandes de démonstration peuvent être réinitialisés lors d'un redémarrage ou déploiement.
 
 ---
 

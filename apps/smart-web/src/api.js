@@ -1,7 +1,8 @@
-// Thin client for the FastAPI backend (proxied on /api by Vite).
+// Use a same-origin /api proxy locally and the configured API origin in production.
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/+$/, "");
 
 async function request(path, options = {}) {
-  const response = await fetch(`/api${path}`, {
+  const response = await fetch(`${API_BASE_URL}/api${path}`, {
     headers: { Accept: "application/json", ...(options.headers || {}) },
     ...options,
   });
