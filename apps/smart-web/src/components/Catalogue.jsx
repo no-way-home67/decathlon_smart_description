@@ -6,22 +6,19 @@ import { money } from "./money.js";
 const FILTERS = [
   ["all", "allTypes", () => true],
   ["gravel", "typeGravel", (p) => p.product_subtype === "gravel"],
-  ["road", "typeRoad", (p) => p.product_subtype === "road"],
-  ["mtb", "typeMtb", (p) => p.product_subtype === "mountain"],
-  ["city", "typeCity", (p) => p.product_subtype === "city"],
-  ["trekking", "typeTrekking", (p) => p.product_subtype === "trekking"],
   ["socks", "typeSocks", (p) => p.product_type === "socks"],
 ];
 
 export default function Catalogue({ t, items, onOpen }) {
   const [filter, setFilter] = useState("all");
   const [sort, setSort] = useState("price");
+  const featuredItems = useMemo(() => items.filter((product) => product.id === "socks" || product.id === "gravel"), [items]);
   const shown = useMemo(() => {
     const test = (FILTERS.find((f) => f[0] === filter) || FILTERS[0])[2];
-    const list = items.filter(test);
+    const list = featuredItems.filter(test);
     return list.sort((a, b) => (sort === "price" ? (a.price ?? 1e9) - (b.price ?? 1e9) : String(a.name).localeCompare(String(b.name))));
-  }, [items, filter, sort]);
-  const count = (f) => items.filter(f[2]).length;
+  }, [featuredItems, filter, sort]);
+  const count = (f) => featuredItems.filter(f[2]).length;
 
   return (
     <section className="catalogue" aria-labelledby="cat-title">
@@ -47,10 +44,10 @@ export default function Catalogue({ t, items, onOpen }) {
           <li key={p.id}>
             <button type="button" className="pcard" onClick={() => onOpen(p.id)} aria-label={`${t("seeProduct")} : ${p.name}`}>
               <div className="pcard__visual">
-                {p.product_type === "bike" ? (
-                  <BikeSilhouette kind={p.x3d?.step_through && p.x3d?.kind === "trekking" ? "trekking_step" : p.x3d?.kind || "gravel"} color={p.colors[0]?.hex || "#888"} title={p.name} />
-                ) : p.image ? (
+                {p.image ? (
                   <img src={p.image} alt="" loading="lazy" />
+                ) : p.product_type === "bike" ? (
+                  <BikeSilhouette kind={p.x3d?.step_through && p.x3d?.kind === "trekking" ? "trekking_step" : p.x3d?.kind || "gravel"} color={p.colors[0]?.hex || "#888"} title={p.name} />
                 ) : (
                   <SockSilhouette color={p.colors[0]?.hex || "#888"} title={p.name} />
                 )}

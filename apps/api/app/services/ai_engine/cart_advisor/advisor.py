@@ -83,6 +83,12 @@ _T = {
     "court_shoes": ("Chaussures de sport de raquette", "Racket-sport shoes",
                     "Des chaussures adaptées aux appuis latéraux complètent ces chaussettes.",
                     "Shoes made for lateral moves go well with these socks."),
+    "sportswear": ("Vêtements de sport", "Sportswear",
+                   "Une tenue adaptée complète l'équipement pour les disciplines indiquées dans la fiche.",
+                   "Suitable sportswear complements the equipment for the disciplines listed in the product sheet."),
+    "racket_accessories": ("Accessoires de sports de raquette", "Racket-sport accessories",
+                           "Des accessoires de raquette complètent l'équipement pour les disciplines indiquées dans la fiche.",
+                           "Racket accessories complement the equipment for the disciplines listed in the product sheet."),
 }
 
 
@@ -157,6 +163,8 @@ def suggest_gear(
             racket = _find(lines, r"tennis|badminton|padel|squash|raquette|racket")
             if racket:
                 add("court_shoes", "optional", f, racket)
+                add("sportswear", "optional", f, racket)
+                add("racket_accessories", "optional", f, racket)
     result = sorted(seen.values(), key=lambda s: _ORDER[s.priority])
     if lvl == "amateur":
         result = [s for s in result if s.priority != "optional"] or result[:3]

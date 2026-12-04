@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import Gallery from "./Gallery.jsx";
 import Description from "./Description.jsx";
 import Reviews from "./Reviews.jsx";
@@ -7,13 +7,6 @@ import LevelBadge from "./LevelBadge.jsx";
 import AudioButton from "./AudioButton.jsx";
 import Ecosystem from "./Ecosystem.jsx";
 import SockSilhouette from "./SockSilhouette.jsx";
-
-const SECTIONS = [
-  ["atelier", "navProduit"],
-  ["details", "navDescription"],
-  ["ecosysteme", "navEco"],
-  ["avis", "navAvisItem"],
-];
 
 function SecHead({ n, eyebrow, title, lead }) {
   return (
@@ -27,28 +20,18 @@ function SecHead({ n, eyebrow, title, lead }) {
 
 // Same scroll architecture as the bike page, for products without a 3D model: product, description, ecosystem, reviews.
 export default function ProductSections({ t, lang, level, page, facts, item, images, name, color, a11y, suggestions, titleBlock, buy, shownName, loading }) {
-  const [current, setCurrent] = useState("atelier");
   useEffect(() => {
-    if (typeof IntersectionObserver === "undefined") return undefined;
-    const els = SECTIONS.map(([id]) => document.getElementById(id)).filter(Boolean);
-    const io = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && setCurrent(e.target.id)), { threshold: 0.35 });
-    els.forEach((el) => io.observe(el));
+    if (typeof IntersectionObserver === "undefined") {
+      document.querySelectorAll(".reveal").forEach((el) => el.classList.add("visible"));
+      return undefined;
+    }
     const reveal = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && e.target.classList.add("visible")), { threshold: 0.12 });
     document.querySelectorAll(".reveal").forEach((el) => reveal.observe(el));
-    return () => { io.disconnect(); reveal.disconnect(); };
+    return () => { reveal.disconnect(); };
   }, [page]);
-  const go = (id) => document.getElementById(id)?.scrollIntoView({ behavior: a11y.reduceMotion ? "auto" : "smooth", block: "start" });
 
   return (
     <>
-      <nav className="dots" aria-label={t("dotNav")}>
-        {SECTIONS.map(([id, key]) => (
-          <button key={id} type="button" className={`dots__dot${current === id ? " dots__dot--on" : ""}`} aria-label={t(key)} aria-current={current === id ? "true" : undefined} onClick={() => go(id)}>
-            <span className="dots__label">{t(key)}</span>
-          </button>
-        ))}
-      </nav>
-
       <section id="atelier" className="sx sx--page sx--product" aria-label={t("navProduit")}>
         <div className="hero hero--std">
           <div className="hero__visual">{images?.length ? <Gallery images={images} name={name} t={t} /> : <div className="sock-hero"><SockSilhouette color={color} title={name} /></div>}</div>

@@ -24,8 +24,11 @@ def test_grounded_suggestions_cite_the_sheet(bike):
 
 
 def test_socks_never_get_bike_gear(socks):
-    ids = [s.id for s in suggest_gear([analyze_product(socks)], "professional")]
-    assert "helmet" not in ids and "court_shoes" in ids
+    suggestions = suggest_gear([analyze_product(socks)], "professional")
+    by_id = {suggestion.id: suggestion for suggestion in suggestions}
+    assert {"court_shoes", "sportswear", "racket_accessories"} <= by_id.keys()
+    assert not {"helmet", "lights", "repair"} & by_id.keys()
+    assert all(suggestion.grounded_on for suggestion in suggestions)
 
 
 def test_cart_totals_and_template(bike):

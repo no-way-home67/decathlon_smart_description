@@ -536,7 +536,7 @@ function Stars() {
   const geo = useMemo(() => {
     const rnd = seeded(11);
     const pts = [];
-    for (let i = 0; i < 700; i += 1) {
+    for (let i = 0; i < 350; i += 1) {
       const a = rnd() * Math.PI * 2;
       const h = 0.12 + rnd() * 0.88;
       const r = 70;
@@ -632,7 +632,7 @@ export function NeonScene({ motion, theme = "alpine" }) {
       <color attach="background" args={[p.sky]} />
       <fog attach="fog" args={[p.sky, 14, 60]} />
       <hemisphereLight args={["#6f88d8", p.ground, 0.7]} />
-      <directionalLight position={[-4, 6, 5]} intensity={0.9} color="#9db8ff" castShadow shadow-mapSize={[1024, 1024]} shadow-camera-left={-3} shadow-camera-right={3} shadow-camera-top={3} shadow-camera-bottom={-1} />
+      <directionalLight position={[-4, 6, 5]} intensity={0.9} color="#9db8ff" />
       <pointLight position={[0.2, 0.25, 0.9]} color={p.neon} intensity={2.2} distance={5} decay={1.6} />
       <Stars />
       <Backdrop theme={theme} p={p} />

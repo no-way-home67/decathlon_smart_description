@@ -8,14 +8,6 @@ import Ecosystem from "./Ecosystem.jsx";
 
 const BikeViewer = lazy(() => import("../three/BikeViewer.jsx"));
 
-const SECTIONS = [
-  ["atelier", "navAtelier"],
-  ["terrain", "navTerrain"],
-  ["details", "navDetails"],
-  ["ecosysteme", "navEco"],
-  ["avis", "navAvis"],
-];
-
 // Mounts the (heavy) 3D viewer only while its section is near the screen, so at most two WebGL contexts live at once.
 function LazyViewer({ t, children }) {
   const ref = useRef(null);
@@ -47,22 +39,16 @@ function SecHead({ n, eyebrow, title, lead }) {
   );
 }
 
-// The bike page as five scroll sections (workshop, terrain, components, ecosystem, reviews) with a dot navigator.
+// The bike page as five scroll sections (workshop, terrain, components, ecosystem, reviews).
 export default function BikeSections({ t, lang, level, page, facts, item, images, frameColor, a11y, suggestions, night, titleBlock, buy, shownName, loading }) {
-  const [current, setCurrent] = useState("atelier");
-
   useEffect(() => {
-    const els = SECTIONS.map(([id]) => document.getElementById(id)).filter(Boolean);
-    if (typeof IntersectionObserver === "undefined") return undefined;
-    const io = new IntersectionObserver(
-      (entries) => entries.forEach((e) => e.isIntersecting && setCurrent(e.target.id)),
-      { threshold: 0.45 },
-    );
-    els.forEach((el) => io.observe(el));
+    if (typeof IntersectionObserver === "undefined") {
+      document.querySelectorAll(".reveal").forEach((el) => el.classList.add("visible"));
+      return undefined;
+    }
     const reveal = new IntersectionObserver((entries) => entries.forEach((e) => e.isIntersecting && e.target.classList.add("visible")), { threshold: 0.12 });
     document.querySelectorAll(".reveal").forEach((el) => reveal.observe(el));
     return () => {
-      io.disconnect();
       reveal.disconnect();
     };
   }, [page]);
@@ -71,22 +57,12 @@ export default function BikeSections({ t, lang, level, page, facts, item, images
     facts, level, lang, t, frameColor, images, reducedMotion: a11y.reduceMotion, suggestions, x3d: item?.x3d, night,
     partReviews: page?.reviews?.part_stats, reviewsTotal: page?.reviews?.considered || 0,
   };
-  const go = (id) => document.getElementById(id)?.scrollIntoView({ behavior: a11y.reduceMotion ? "auto" : "smooth", block: "start" });
 
   return (
     <>
-      <nav className="dots" aria-label={t("dotNav")}>
-        {SECTIONS.map(([id, key]) => (
-          <button key={id} type="button" className={`dots__dot${current === id ? " dots__dot--on" : ""}`} aria-label={t(key)} aria-current={current === id ? "true" : undefined} onClick={() => go(id)}>
-            <span className="dots__label">{t(key)}</span>
-          </button>
-        ))}
-      </nav>
-
       <section id="atelier" className="sx sx--hero" aria-label={t("navAtelier")}>
         <LazyViewer t={t}>
           <BikeViewer {...common} mode="atelier" cta={buy}>
-            <span className="eyebrow eyebrow--pill">{t("atelierEyebrow")}</span>
             {titleBlock}
           </BikeViewer>
         </LazyViewer>
@@ -94,8 +70,11 @@ export default function BikeSections({ t, lang, level, page, facts, item, images
 
       <section id="terrain" className="sx sx--hero sx--terrain" aria-label={t("navTerrain")}>
         <LazyViewer t={t}>
-          <BikeViewer {...common} mode="terrain" />
-          <h2 className="sr-only">{t("terrainTitle")}</h2>
+          <BikeViewer {...common} mode="terrain">
+            <span className="eyebrow eyebrow--pill">{t("terrainEyebrow")}</span>
+            <h2 className="title">{t("terrainTitle")}</h2>
+            <p className="vz__hint">{t("terrainLead")}</p>
+          </BikeViewer>
         </LazyViewer>
       </section>
 
@@ -125,11 +104,11 @@ export default function BikeSections({ t, lang, level, page, facts, item, images
       </section>
 
       <section id="avis" className="sx sx--page" aria-label={t("navAvis")}>
-        <SecHead n={5} eyebrow={t("diagEyebrow")} title={t("avisTitle")} lead={t("avisLead")} />
+        <SecHead n={5} eyebrow={t("reviews")} title={t("avisTitle")} lead={t("avisLead")} />
+        {page && <div><Reviews t={t} lang={lang} reviews={page.reviews} easy={a11y.easy} /></div>}
         <LazyViewer t={t}>
           <BikeViewer {...common} mode="diagnostic" />
         </LazyViewer>
-        {page && <div className="reveal"><Reviews t={t} lang={lang} reviews={page.reviews} easy={a11y.easy} /></div>}
       </section>
     </>
   );

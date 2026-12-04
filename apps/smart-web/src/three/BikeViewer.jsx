@@ -10,7 +10,7 @@ import { CaptureBridge, Motion, NEON_THEMES, NeonScene, RouteScene, StudioEnviro
 import { ACCESSORIES, PARTS, VIEWS, anchorFor, explainFor, partsFor, specLinesFor } from "./parts.js";
 import { bikeVariant } from "./variant.js";
 
-const NEON_VIEW = { position: [-1.9, 0.75, 2.3], target: [0.25, 0.55, 0] };
+const NEON_VIEW = { position: [-2.7, 1.35, 2.7], target: [0.2, 0.75, 0] };
 const SCENE_VIEWS = {
   route: { position: [-2.7, 1.35, 2.7], target: [0.2, 0.75, 0] },
   trail: { position: [2.5, 1.25, 2.7], target: [0.05, 0.7, 0] },
@@ -104,22 +104,25 @@ function partTone(stat) {
   return stat.positive > 0 ? "good" : "none";
 }
 
+function positivePartTone(stat) {
+  return (stat?.reviews || []).some((review) => review.stance === "positive" && Number(review.review?.rating) >= 5) ? "good" : "none";
+}
+
 function PartReviews({ stat, total, t, noTitle = false }) {
   if (!total) return null;
+  const reviews = (stat?.reviews || []).filter((review) => review.stance === "positive" && Number(review.review?.rating) >= 5);
   return (
     <div className="part-reviews">
       {!noTitle && <p className="sug-eyebrow">{t("partReviews")}</p>}
-      {!stat || !stat.count ? (
-        <p className="small muted">{t("partNoReviews")}</p>
+      {reviews.length === 0 ? (
+        <p className="small muted">{t("partNoPositiveReviews")}</p>
       ) : (
         <>
           <p className="part-reviews__count">
-            {stat.positive > 0 && <span className="stance stance--positive">{stat.positive} {t("diagGood")}</span>}
-            {stat.critical > 0 && <span className="stance stance--critical">{stat.critical} {t("diagBad")}</span>}
-            {stat.neutral > 0 && <span className="stance stance--neutral">{stat.neutral} {t("legMixed")}</span>}
+            <span className="stance stance--positive">{reviews.length} {t("diagGood")}</span>
           </p>
           <ul className="part-reviews__list">
-            {stat.reviews.map((s) => (
+            {reviews.map((s) => (
               <li key={s.review.review_id} className={`review review--${s.stance}`}>
                 <strong>{"★".repeat(Math.round(s.review.rating))}{s.review.title ? ` ${s.review.title}` : ""}</strong>
                 <p>{s.review.text}</p>
@@ -206,22 +209,14 @@ function PartPanel({ selectedId, level, facts, suggestions, lang, t, onClose, va
 // Review inspector for one part (diagnostic section): counts come from the reviews that name the part.
 function DiagPanel({ part, stat, total, lang, t }) {
   if (!part) return null;
-  const tone = partTone(stat);
-  const share = stat?.count ? Math.round((stat.positive / stat.count) * 100) : null;
+  const tone = positivePartTone(stat);
   return (
     <aside className="part-panel part-panel--static diag-panel" aria-live="polite">
       <div className="diag-panel__top">
         <span className="sug-eyebrow">{t("inspector")}</span>
-        {tone !== "none" && <span className={`stance stance--${tone === "good" ? "positive" : tone === "bad" ? "critical" : "neutral"}`}>{t(`leg_${tone}`)}</span>}
+        {tone === "good" && <span className="stance stance--positive">{t("leg_good")}</span>}
       </div>
       <h3><span className="part-panel__n">{part.n}</span> {part.name[lang]}</h3>
-      {share !== null && (
-        <div className="diag__score diag__score--inline" role="group" aria-label={t("partSatisfaction")}>
-          <span className="diag__score-n">{share}<small>%</small></span>
-          <span className="diag__score-l">{t("partSatisfaction")}</span>
-          <span className="diag__bar" aria-hidden="true"><span style={{ width: `${share}%` }} /></span>
-        </div>
-      )}
       {total ? <PartReviews stat={stat} total={total} t={t} noTitle /> : <p className="small muted">{t("noReviewsYet")}</p>}
     </aside>
   );
@@ -249,7 +244,6 @@ export default function BikeViewer({ facts, level, lang, t, frameColor, images, 
   const [autoRotate, setAutoRotate] = useState(false);
   const [zoom, setZoom] = useState(1);
   const [toolsOpen, setToolsOpen] = useState(false);
-  const [tone, setTone] = useState("all");
   const [selected, setSelected] = useState(null);
   const [hovered, setHovered] = useState(null);
   const [explode, setExplode] = useState(false);
@@ -257,7 +251,6 @@ export default function BikeViewer({ facts, level, lang, t, frameColor, images, 
   const [showMarkers, setShowMarkers] = useState(true);
   const [accessories, setAccessories] = useState(false);
   const [duskPick, setDusk] = useState(false);
-  const [neonTheme, setNeonTheme] = useState("alpine"); // terrain section: sleek night scenes
   const dusk = duskPick || !!night; // dark theme = night ride
   const [soundOn, setSoundOn] = useState(false);
   const soundRef = useRef(null);
@@ -308,8 +301,6 @@ export default function BikeViewer({ facts, level, lang, t, frameColor, images, 
     if (next !== "studio") setSpeedKmh(DEFAULT_SPEED[next]);
   };
 
-  const pickTerrain = (id) => setNeonTheme(id);
-
   const basePreset = mode === "terrain" ? NEON_VIEW : view === "follow" ? SCENE_VIEWS[scene] || VIEWS.all : VIEWS[view] || VIEWS.all;
   // Full-bleed hero: keep the bike clear of the overlay panels (title and parts on the left, CTA at the bottom).
   const preset = useMemo(
@@ -330,7 +321,7 @@ export default function BikeViewer({ facts, level, lang, t, frameColor, images, 
     focusMode: studio && explode,
     groups,
     variant,
-    neon: mode === "terrain" ? NEON_THEMES[neonTheme].neon : null,
+    neon: mode === "terrain" ? NEON_THEMES.alpine.neon : null,
   };
 
   const shoot4k = () => {
@@ -373,8 +364,6 @@ export default function BikeViewer({ facts, level, lang, t, frameColor, images, 
   const cameraViews = studio
     ? []
     : [["follow", t("viewFollow")], ["all", t("viewAll")], ["drive", t("viewDrive")], ["brakes", t("viewBrakes")]];
-  const dimmed = (id) => mode === "diagnostic" && tone !== "all" && partTone(partReviews?.[id]) !== tone;
-
   const toolsButtons = (
     <>
       {mode === "atelier" && (
@@ -426,13 +415,11 @@ export default function BikeViewer({ facts, level, lang, t, frameColor, images, 
       )}
       {mode === "diagnostic" && (
         <div className="vz__chips" role="group" aria-label={t("diagFilter")}>
-          {[["all", t("diagAllParts")], ["good", t("diagGood")], ["bad", t("diagBad")]].map(([id, label]) => (
-            <button key={id} type="button" className={`chip chip--${id}${tone === id ? " chip--on" : ""}`} aria-pressed={tone === id} onClick={() => setTone(id)}>{label}</button>
-          ))}
+          <button type="button" className={`chip${selected ? "" : " chip--on"}`} aria-pressed={!selected} onClick={() => setSelected(null)}>{t("diagAllParts")}</button>
           <span className="vz__sep" aria-hidden="true" />
           {visibleParts.map((p) => (
-            <button key={p.id} type="button" className={`chip chip--part${activeId === p.id ? " chip--on" : ""}`} aria-pressed={activeId === p.id} onClick={() => choose(p.id, true)} disabled={dimmed(p.id)}>
-              <span className={`legend__dot legend__dot--${partTone(partReviews?.[p.id])}`} aria-hidden="true" /> {p.name[lang]}
+            <button key={p.id} type="button" className={`chip chip--part${activeId === p.id ? " chip--on" : ""}`} aria-pressed={activeId === p.id} onClick={() => choose(p.id, true)}>
+              <span className={`legend__dot legend__dot--${positivePartTone(partReviews?.[p.id])}`} aria-hidden="true" /> {p.name[lang]}
             </button>
           ))}
         </div>
@@ -442,10 +429,10 @@ export default function BikeViewer({ facts, level, lang, t, frameColor, images, 
         <div className={`viewer__stage viewer__stage--${scene}`}>
           {hasWebgl ? (
             <Canvas
-              shadows
-              dpr={[1, 2]}
+              shadows={mode !== "terrain"}
+              dpr={mode === "terrain" ? [1, 1.25] : [1, 2]}
               camera={{ position: VIEWS.all.position, fov: 35, near: 0.01, far: 200 }}
-              gl={{ antialias: true, alpha: true, preserveDrawingBuffer: true, toneMapping: THREE.ACESFilmicToneMapping, outputColorSpace: THREE.SRGBColorSpace }}
+              gl={{ antialias: mode !== "terrain", alpha: true, preserveDrawingBuffer: mode !== "terrain", toneMapping: THREE.ACESFilmicToneMapping, outputColorSpace: THREE.SRGBColorSpace }}
               onPointerMissed={() => setSelected(null)}
               aria-label={t("viewerHelp")}
               role="img"
@@ -455,21 +442,21 @@ export default function BikeViewer({ facts, level, lang, t, frameColor, images, 
               <Motion motion={motion} speed={speed} paused={!moving || reducedMotion} />
               <Suspense fallback={null}>
                 {scene === "studio" && <StudioScene />}
-                {mode === "terrain" && <NeonScene motion={motion} theme={neonTheme} />}
+                {mode === "terrain" && <NeonScene motion={motion} theme="alpine" />}
                 {mode !== "terrain" && scene === "route" && <RouteScene motion={motion} dusk={dusk} />}
                 {mode !== "terrain" && scene === "trail" && <TrailScene motion={motion} night={!!night} />}
                 <TerrainRig motion={motion} active={mode !== "terrain" && scene === "trail"} variant={variant}>
                   <BikeContext.Provider value={ctx}>
                     <BikeModel frameColor={frameColor} offsets={offsets} accessoryOffsets={accessoryOffsets} />
                   </BikeContext.Provider>
-                  {!studio && mode !== "terrain" && <Rider motion={motion} selected={selected} onSelect={(id) => choose(id)} variant={variant} />}
+                  {!studio && <Rider motion={motion} selected={selected} onSelect={(id) => choose(id)} variant={variant} />}
                   {!studio && mode !== "terrain" && dusk && accessories && <HeadLight />}
                 </TerrainRig>
               </Suspense>
               <OrbitControls makeDefault enableZoom={false} enableDamping autoRotate={autoRotate && !reducedMotion} autoRotateSpeed={1.6} minDistance={0.35} maxDistance={studio ? 4 : 7} maxPolarAngle={Math.PI / 2 - 0.03} target={VIEWS.all.target} />
               <CameraRig goalKey={goalKey} preset={preset} scale={(studio && explode && view === "all" ? 1.3 : 1) * (view === "all" || view === "follow" ? (mode === "atelier" ? 1.3 : 1.12) : 1.08) * zoom} reducedMotion={reducedMotion} />
               {studio && showMarkers && <MarkerTracker parts={visibleParts} groups={groups} buttons={markerEls} variant={variant} />}
-              <CaptureBridge apiRef={capture} />
+              {mode !== "terrain" && <CaptureBridge apiRef={capture} />}
               {scene === "trail" && (variant.forkTravel > 0 || variant.rearTravel > 0) && <SuspGauge motion={motion} variant={variant} el={gaugeEl} t={t} />}
             </Canvas>
           ) : (
@@ -486,7 +473,8 @@ export default function BikeViewer({ facts, level, lang, t, frameColor, images, 
           {hasWebgl && studio && showMarkers && (
             <div className="markers">
               {visibleParts.map((p) => {
-                const label = `${p.name[lang]}${partReviews?.[p.id]?.count ? ` — ${t(`leg_${partTone(partReviews[p.id])}`)}` : ""}`;
+                const markerTone = mode === "diagnostic" ? positivePartTone(partReviews?.[p.id]) : partTone(partReviews?.[p.id]);
+                const label = `${p.name[lang]}${partReviews?.[p.id]?.count ? ` — ${t(`leg_${markerTone}`)}` : ""}`;
                 return (
                   <button
                     key={p.id}
@@ -495,7 +483,7 @@ export default function BikeViewer({ facts, level, lang, t, frameColor, images, 
                       else markerEls.current.delete(p.id);
                     }}
                     type="button"
-                    className={`marker marker--${mode === "diagnostic" || mode === "atelier" ? partTone(partReviews?.[p.id]) : "none"}${activeId === p.id ? " marker--active" : ""}${dimmed(p.id) ? " marker--dim" : ""}`}
+                    className={`marker marker--${mode === "diagnostic" || mode === "atelier" ? markerTone : "none"}${activeId === p.id ? " marker--active" : ""}`}
                     style={{ visibility: "hidden" }}
                     onClick={() => choose(p.id)}
                     aria-label={label}
@@ -508,7 +496,7 @@ export default function BikeViewer({ facts, level, lang, t, frameColor, images, 
             </div>
           )}
 
-          {isFull && mode !== "terrain" && (
+          {isFull && (
             <div className="vz__left">
               {children}
             </div>
@@ -517,14 +505,6 @@ export default function BikeViewer({ facts, level, lang, t, frameColor, images, 
           {mode === "atelier" && activePart && (
             <div className="vz__right vz__right--part">
               <PartPanel selectedId={activeId} level={level} facts={facts} suggestions={suggestions} lang={lang} t={t} onClose={selected ? () => setSelected(null) : null} variant={variant} partReviews={partReviews} reviewsTotal={reviewsTotal} staticLayout showReviews={false} />
-            </div>
-          )}
-
-          {mode === "terrain" && (
-            <div className="vz__scenes" role="group" aria-label={t("scenes")}>
-              {[["alpine", t("terrainRoute")], ["gravel", t("terrainTrail")], ["city", t("terrainCity")]].map(([id, label]) => (
-                <button key={id} type="button" className={`vz__btn${neonTheme === id ? " vz__btn--on" : ""}`} aria-pressed={neonTheme === id} onClick={() => pickTerrain(id)}>{label}</button>
-              ))}
             </div>
           )}
 
@@ -568,7 +548,7 @@ export default function BikeViewer({ facts, level, lang, t, frameColor, images, 
 
           {mode === "diagnostic" && hasWebgl && showMarkers && partReviews && Object.keys(partReviews).length > 0 && (
             <ul className="legend legend--static" aria-label={t("legTitle")}>
-              {["good", "mixed", "bad", "none"].map((k) => (
+              {["good", "none"].map((k) => (
                 <li key={k}><span className={`legend__dot legend__dot--${k}`} aria-hidden="true" />{t(`leg_${k}`)}</li>
               ))}
             </ul>

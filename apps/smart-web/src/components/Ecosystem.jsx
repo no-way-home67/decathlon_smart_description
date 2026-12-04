@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import Icon from "./Icon.jsx";
 
 // Bike drawing (in a 1000-wide design space centred on x=500) with one glowing node per suggestion.
 // Each node sits on the part of the bike the suggestion is for, and its line is drawn to the real position
@@ -9,6 +10,9 @@ const NODE_BY_KIND = {
   lock: [456, 66], // lock: seat post
   tools: [486, 140], // pump / repair kit: frame (bottom bracket)
   tyre: [580, 140], // tyres: front wheel
+  shoes: [580, 140],
+  apparel: [420, 140],
+  racket: [456, 66],
   generic: [420, 140],
 };
 const KIND_RULES = [
@@ -17,8 +21,22 @@ const KIND_RULES = [
   ["lock", /antivol|lock|cadenas/i],
   ["tools", /pompe|répar|repar|pump|kit|outil/i],
   ["tyre", /pneu|tyre|tire|chambre/i],
+  ["shoes", /chaussures|racket-sport shoes/i],
+  ["apparel", /vêtements de sport|sportswear/i],
+  ["racket", /accessoires de sports de raquette|racket-sport accessories/i],
 ];
 const FALLBACK = ["generic", "tools", "light", "lock"];
+const ICON_BY_KIND = { head: "helmet", light: "light", lock: "lock", tools: "tool", tyre: "tire", shoes: "shoe", apparel: "shirt", racket: "racket" };
+const IMAGE_BY_ID = {
+  helmet: "https://contents.mediadecathlon.com/m15453534/k$0eff7a074b0beab7c90e878b5ec22819/picture.jpg?format=auto&f=640x0",
+  lights: "https://contents.mediadecathlon.com/m28754135/k$827962aad5e611e2fc9527d44d954fa4/picture.jpg?format=auto&f=640x0",
+  lock: "https://contents.mediadecathlon.com/m17673625/k$430be97c1e0b2cbf68259ae5cba139a0/picture.jpg?format=auto&f=640x0",
+};
+
+function iconForSuggestion(title) {
+  const hit = KIND_RULES.find(([, re]) => re.test(title || ""));
+  return ICON_BY_KIND[hit?.[0]] || "box";
+}
 
 function nodesFor(list) {
   const used = new Set();
@@ -34,8 +52,9 @@ function nodesFor(list) {
 const H = 300; // svg height; lines end at the bottom edge, right above the cards
 
 export default function Ecosystem({ t, suggestions, plain = false }) {
-  const list = useMemo(() => (suggestions || []).slice(0, 4), [suggestions]);
+  const list = useMemo(() => (suggestions || []).filter((suggestion) => suggestion.id !== "repair").slice(0, 4), [suggestions]);
   const [active, setActive] = useState(0);
+  const [unavailableImages, setUnavailableImages] = useState(() => new Set());
   const wrap = useRef(null);
   const cardRefs = useRef([]);
   const [geo, setGeo] = useState({ w: 1000, xs: [] });
@@ -94,23 +113,39 @@ export default function Ecosystem({ t, suggestions, plain = false }) {
       )}
 
       <ul className="eco__cards" style={{ gridTemplateColumns: `repeat(${n}, minmax(0, 1fr))` }}>
-        {list.map((s, i) => (
-          <li key={s.id} ref={(el) => { cardRefs.current[i] = el; }}>
-            <button type="button" className={`eco__card sugg--${s.priority}${i === active ? " eco__card--on" : ""}`} onMouseEnter={() => setActive(i)} onFocus={() => setActive(i)} onClick={() => setActive(i)}>
-              <span className={`prio prio--${s.priority}`}>{t(`prio_${s.priority}`)}</span>
-              <strong>{s.title}</strong>
-              <span className="small muted">{t("aiSuggested")} · {t("notIncluded")}</span>
-            </button>
-          </li>
-        ))}
+        {list.map((s, i) => {
+          const image = s.image || IMAGE_BY_ID[s.id];
+          const showImage = image && !unavailableImages.has(s.id);
+          return (
+            <li key={s.id} ref={(el) => { cardRefs.current[i] = el; }}>
+              <button type="button" className={`eco__card sugg--${s.priority}${i === active ? " eco__card--on" : ""}`} aria-pressed={i === active} onMouseEnter={() => setActive(i)} onFocus={() => setActive(i)} onClick={() => setActive(i)}>
+                <span className="eco__card-head">
+                  <span className={`eco__icon${showImage ? " eco__icon--image" : ""}`}>
+                    {showImage ? (
+                      <img
+                        className="eco__image"
+                        src={image}
+                        alt=""
+                        loading="lazy"
+                        decoding="async"
+                        onError={() => setUnavailableImages((currentImages) => new Set(currentImages).add(s.id))}
+                      />
+                    ) : <Icon name={iconForSuggestion(s.title)} size={24} />}
+                  </span>
+                  <strong>{s.title}</strong>
+                </span>
+                <span className={`prio prio--${s.priority}`}>{t(`prio_${s.priority}`)}</span>
+                <span className="small muted">{t("aiSuggested")} · {t("notIncluded")}</span>
+              </button>
+            </li>
+          );
+        })}
       </ul>
 
       <p className="eco__pop" aria-live="polite">
         <span className="sug-eyebrow">✦ {current.title}</span> {current.reason}
         {current.grounded_on?.[0] ? <span className="muted small"> · {t("groundedOn")} : {current.grounded_on[0]}</span> : null}
       </p>
-
-      <p className="small muted">{t("ecoHint")}</p>
     </div>
   );
 }

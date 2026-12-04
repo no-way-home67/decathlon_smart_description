@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { getAiPage, getCart, getCatalogue, getFacts, getProduct, getProductSuggestions, getUser, logout as apiLogout, me } from "./api.js";
 import { translator } from "./i18n.js";
-import { PERSONAS } from "./personas.js";
 import { load, save, sessionId } from "./storage.js";
 import Header from "./components/Header.jsx";
 import BuyBox from "./components/BuyBox.jsx";
@@ -12,6 +11,7 @@ import Catalogue from "./components/Catalogue.jsx";
 import A11yPanel from "./components/A11yPanel.jsx";
 import BikeSections from "./components/BikeSections.jsx";
 import ProductSections from "./components/ProductSections.jsx";
+import SockSections from "./components/SockSections.jsx";
 
 const PREVIEW_COLOURS = [
   { key: "pc_red", hex: "#c62828" }, { key: "pc_orange", hex: "#ef7b1a" }, { key: "pc_yellow", hex: "#f2c200" }, { key: "pc_green", hex: "#2e7d32" },
@@ -35,7 +35,6 @@ export default function App() {
   const [catalogue, setCatalogue] = useState([]);
   const [colorIdx, setColorIdx] = useState(0);
   const [preview, setPreview] = useState(null);
-  const [personaId, setPersonaId] = useState(() => load("sd.persona", null));
   const [lang, setLang] = useState(() => load("sd.lang", "fr"));
   const [theme, setTheme] = useState(() => {
     const saved = load("sd.theme", null);
@@ -57,7 +56,7 @@ export default function App() {
   const [suggestions, setSuggestions] = useState([]);
 
   // A real signed-in account wins over the demo accounts.
-  const userId = auth?.user?.id || personaId;
+  const userId = auth?.user?.id || null;
 
   const t = useMemo(() => translator(lang), [lang]);
 
@@ -72,7 +71,6 @@ export default function App() {
     setView("product");
     window.scrollTo({ top: 0 });
   };
-  useEffect(() => save("sd.persona", personaId), [personaId]);
   useEffect(() => save("sd.lang", lang), [lang]);
   useEffect(() => save("sd.a11y", a11y), [a11y]);
   useEffect(() => save("sd.theme", theme), [theme]);
@@ -185,30 +183,37 @@ export default function App() {
   const isBikeNow = item ? item.product_type === "bike" : productId === "gravel";
   const frameColor = (isBikeNow && preview?.hex) || colors[colorIdx]?.hex || colors[0]?.hex || product?.variants?.[0]?.colors?.[0]?.colorHexa || "#DECDBB";
   const isBike = item ? item.product_type === "bike" : productId === "gravel";
-  const persona = PERSONAS.find((p) => p.id === personaId) || PERSONAS[0];
-  const shownName = auth?.user ? auth.user.display_name : persona.id ? persona.name : null;
+  const isSock = item?.product_type === "socks";
+  const shownName = auth?.user?.display_name || null;
 
   const titleNode = (
     <>
-            <button type="button" className="link-btn back" onClick={() => setView("catalogue")}>{t("backToCatalogue")}</button>
       <p className="eyebrow">{product?.brand}</p>
       <h1 className="title">{product?.name || t("loading")}</h1>
       {colors.length > 0 && (
-        <div className="colour-pick" role="radiogroup" aria-label={t("colour")}>
-          {colors.map((c, i) => (
-            <button key={c.label} type="button" role="radio" aria-checked={i === colorIdx} className={`swatch swatch--lg${i === colorIdx ? " swatch--on" : ""}`} style={{ background: c.hex || "#ccc" }} title={c.label} onClick={() => { setColorIdx(i); setPreview(null); }} />
-          ))}
-          <span className="small">
-            {t("colour")} : <strong>{isBike && preview ? t(preview.key) : colors[colorIdx]?.label}</strong>
-            {isBike && preview ? <span className="muted"> ({t("previewColour")})</span> : item?.color_hex_is_approximation ? <span className="muted"> ({t("approxColour")})</span> : null}
-          </span>
-          {isBike && (
-            <span className="colour-pick__preview" role="radiogroup" aria-label={t("previewColours")}>
-              <span className="colour-pick__sep" aria-hidden="true" />
-              {PREVIEW_COLOURS.map((c) => (
-                <button key={c.key} type="button" role="radio" aria-checked={preview?.key === c.key} className={`swatch swatch--md${preview?.key === c.key ? " swatch--on" : ""}`} style={{ background: c.hex }} title={`${t(c.key)} · ${t("previewColour")}`} onClick={() => setPreview(c)} />
-              ))}
+        <div className={`colour-pick${isBike ? " colour-pick--bike" : ""}`}>
+          <div className="colour-pick__group">
+            <span className="colour-pick__heading">{t("productColour")}</span>
+            <span className="colour-pick__value">
+              <strong>{colors[colorIdx]?.label}</strong>
+              {item?.color_hex_is_approximation ? <span className="muted"> · {t("approxColour")}</span> : null}
+              {isBike && preview && <span className="colour-pick__preview-value">{t("previewColour")}: {t(preview.key)}</span>}
             </span>
+            <div className="colour-pick__swatches" role="radiogroup" aria-label={t("productColour")}>
+              {colors.map((c, i) => (
+                <button key={c.label} type="button" role="radio" aria-label={c.label} aria-checked={i === colorIdx} className={`swatch swatch--lg${i === colorIdx ? " swatch--on" : ""}`} style={{ background: c.hex || "#ccc" }} title={c.label} onClick={() => { setColorIdx(i); setPreview(null); }} />
+              ))}
+            </div>
+          </div>
+          {isBike && (
+            <div className="colour-pick__group colour-pick__group--preview">
+              <span className="colour-pick__heading">{t("previewPalette")}</span>
+              <div className="colour-pick__preview" role="radiogroup" aria-label={t("previewColours")}>
+                {PREVIEW_COLOURS.map((c) => (
+                  <button key={c.key} type="button" role="radio" aria-label={`${t(c.key)} · ${t("previewColour")}`} aria-checked={preview?.key === c.key} className={`swatch swatch--md${preview?.key === c.key ? " swatch--on" : ""}`} style={{ background: c.hex }} title={`${t(c.key)} · ${t("previewColour")}`} onClick={() => setPreview(c)} />
+                ))}
+              </div>
+            </div>
           )}
         </div>
       )}
@@ -222,15 +227,11 @@ export default function App() {
         t={t}
         lang={lang}
         setLang={setLang}
-        productId={productId}
-        setProductId={openProduct}
         view={view}
         onCatalogue={() => setView("catalogue")}
         productName={item?.name}
-        personaId={personaId}
-        setPersonaId={setPersonaId}
-        a11y={a11y}
-        setA11y={setA11y} theme={theme} setTheme={setTheme}
+        theme={theme}
+        setTheme={setTheme}
         user={auth?.user}
         cartCount={cartCount}
         onOpenAccount={() => setPanel(auth?.user ? "account" : "login")}
@@ -265,6 +266,20 @@ export default function App() {
             buy={buyNode}
             shownName={shownName}
             loading={loading}
+          />
+        ) : isSock ? (
+          <SockSections
+            t={t}
+            lang={lang}
+            page={page}
+            facts={facts}
+            images={product?.images}
+            name={product?.name}
+            color={frameColor}
+            a11y={a11y}
+            suggestions={suggestions}
+            titleBlock={titleNode}
+            buy={buyNode}
           />
         ) : (
           <ProductSections
