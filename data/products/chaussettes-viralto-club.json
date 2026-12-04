@@ -1,0 +1,263 @@
+{
+  "supermodelId": "chaussettes-viralto-club",
+  "webLabel": "Chaussettes de football VIRALTO CLUB",
+  "brandLabel": "KIPSTA",
+  "natureLabel": "chaussettes de football",
+  "catchline": "Chaussettes de football pour les entraînements et les matchs, jusqu'à 3 fois par semaine.",
+  "designedFor": "Les entraînements et matchs de football, jusqu'à 3 fois par semaine.",
+  "description": "<p>Les entraînements et matchs de football, jusqu'à 3 fois par semaine.</p>",
+  "availableOnline": true,
+  "sellableOnline": true,
+  "productBenefits": [
+    {
+      "productBenefitLabel": "transpiration",
+      "productBenefitValue": "Évacuation de la transpiration."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "Type",
+      "structurationValueLabel": "chaussettes de football"
+    },
+    {
+      "structurationTypeLabel": "Conditionnement",
+      "structurationValueLabel": "1 paire"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "football"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "name": "football"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "97b23faf-38a9-508f-8e32-c2977273da00",
+      "webLabel": "Chaussettes de football VIRALTO CLUB noir",
+      "colors": [
+        {
+          "colorLabel": "noir",
+          "colorHexa": "#1c1c1e"
+        }
+      ],
+      "availableOnline": true,
+      "sellableOnline": true,
+      "medias": {
+        "images": {
+          "product": [],
+          "context": []
+        }
+      },
+      "skus": [
+        {
+          "skuId": "1b7252c4-d911-55dd-a0c4-6f82f4aef000",
+          "skuCode": "chaussettes-viralto-club-1",
+          "size": "Taille unique",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "100",
+          "price": 5.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        }
+      ]
+    },
+    {
+      "modelId": "97b23faf-38a9-508f-8e32-c2977273da01",
+      "webLabel": "Chaussettes de football VIRALTO CLUB blanc",
+      "colors": [
+        {
+          "colorLabel": "blanc",
+          "colorHexa": "#f5f5f5"
+        }
+      ],
+      "availableOnline": true,
+      "sellableOnline": true,
+      "medias": {
+        "images": {
+          "product": [],
+          "context": []
+        }
+      },
+      "skus": [
+        {
+          "skuId": "1b7252c4-d911-55dd-a0c4-6f82f4aef001",
+          "skuCode": "chaussettes-viralto-club-2",
+          "size": "Taille unique",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "100",
+          "price": 5.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        }
+      ]
+    },
+    {
+      "modelId": "97b23faf-38a9-508f-8e32-c2977273da02",
+      "webLabel": "Chaussettes de football VIRALTO CLUB rouge",
+      "colors": [
+        {
+          "colorLabel": "rouge",
+          "colorHexa": "#c62828"
+        }
+      ],
+      "availableOnline": true,
+      "sellableOnline": true,
+      "medias": {
+        "images": {
+          "product": [],
+          "context": []
+        }
+      },
+      "skus": [
+        {
+          "skuId": "1b7252c4-d911-55dd-a0c4-6f82f4aef002",
+          "skuCode": "chaussettes-viralto-club-3",
+          "size": "Taille unique",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "100",
+          "price": 5.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        }
+      ]
+    },
+    {
+      "modelId": "97b23faf-38a9-508f-8e32-c2977273da03",
+      "webLabel": "Chaussettes de football VIRALTO CLUB vert",
+      "colors": [
+        {
+          "colorLabel": "vert",
+          "colorHexa": "#2e7d32"
+        }
+      ],
+      "availableOnline": true,
+      "sellableOnline": true,
+      "medias": {
+        "images": {
+          "product": [],
+          "context": []
+        }
+      },
+      "skus": [
+        {
+          "skuId": "1b7252c4-d911-55dd-a0c4-6f82f4aef003",
+          "skuCode": "chaussettes-viralto-club-4",
+          "size": "Taille unique",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "100",
+          "price": 5.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        }
+      ]
+    },
+    {
+      "modelId": "97b23faf-38a9-508f-8e32-c2977273da04",
+      "webLabel": "Chaussettes de football VIRALTO CLUB orange",
+      "colors": [
+        {
+          "colorLabel": "orange",
+          "colorHexa": "#ef7b1a"
+        }
+      ],
+      "availableOnline": true,
+      "sellableOnline": true,
+      "medias": {
+        "images": {
+          "product": [],
+          "context": []
+        }
+      },
+      "skus": [
+        {
+          "skuId": "1b7252c4-d911-55dd-a0c4-6f82f4aef004",
+          "skuCode": "chaussettes-viralto-club-5",
+          "size": "Taille unique",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "100",
+          "price": 5.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        }
+      ]
+    },
+    {
+      "modelId": "97b23faf-38a9-508f-8e32-c2977273da05",
+      "webLabel": "Chaussettes de football VIRALTO CLUB violet",
+      "colors": [
+        {
+          "colorLabel": "violet",
+          "colorHexa": "#6a3fa0"
+        }
+      ],
+      "availableOnline": true,
+      "sellableOnline": true,
+      "medias": {
+        "images": {
+          "product": [],
+          "context": []
+        }
+      },
+      "skus": [
+        {
+          "skuId": "1b7252c4-d911-55dd-a0c4-6f82f4aef005",
+          "skuCode": "chaussettes-viralto-club-6",
+          "size": "Taille unique",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "100",
+          "price": 5.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        }
+      ]
+    }
+  ],
+  "x_source": {
+    "retrieved": "2026-12-04",
+    "sources": [
+      {
+        "title": "Decathlon Pro – Chaussettes de football VIRALTO CLUB blanc (5,99 € TTC)",
+        "url": "https://www.decathlonpro.fr/chaussette-de-football-adulte-f500-blanche-id-8514552.html"
+      },
+      {
+        "title": "Decathlon Pro – VIRALTO CLUB : coloris disponibles",
+        "url": "https://www.decathlonpro.fr/chaussette-de-football-adulte-f500-rouge-id-8514555.html"
+      }
+    ],
+    "caveats": [
+      "Tailles non relevées : taille unique et stock simulés pour le prototype.",
+      "Prix et avis relevés sur les listings publics cités : ils peuvent différer sur decathlon.fr.",
+      "Prix relevé sur decathlonpro.fr ; aucun avis chiffré relevé."
+    ],
+    "color_hex_is_approximation": true,
+    "stock": "simulated"
+  }
+}

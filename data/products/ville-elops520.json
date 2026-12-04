@@ -1,0 +1,164 @@
+{
+  "supermodelId": "ville-elops520",
+  "webLabel": "Vélo de ville ELOPS 520 cadre bas bleu clair",
+  "brandLabel": "ELOPS",
+  "natureLabel": "vélo de ville",
+  "catchline": "Vélo de ville style hollandais, cadre bas, équipé pour les trajets du quotidien.",
+  "designedFor": "Les trajets quotidiens en ville, avec un vélo confortable, sûr et bien équipé.",
+  "description": "<p>Les trajets quotidiens en ville, avec un vélo confortable, sûr et bien équipé.</p>",
+  "availableOnline": true,
+  "sellableOnline": true,
+  "productBenefits": [
+    {
+      "productBenefitLabel": "accessibilité",
+      "productBenefitValue": "Enjambement bas, position droite et guidon réglable en hauteur."
+    },
+    {
+      "productBenefitLabel": "équipement",
+      "productBenefitValue": "Porte-bagage, garde-boue, sonnette et carter de chaîne montés d'origine."
+    },
+    {
+      "productBenefitLabel": "éclairage",
+      "productBenefitValue": "Éclairage par dynamo : pas de pile ni de batterie à recharger."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "Type de vélo",
+      "structurationValueLabel": "vélo de ville à enjambement bas"
+    },
+    {
+      "structurationTypeLabel": "Matière du cadre de vélo",
+      "structurationValueLabel": "acier"
+    },
+    {
+      "structurationTypeLabel": "Fourche",
+      "structurationValueLabel": "acier"
+    },
+    {
+      "structurationTypeLabel": "Nombre de vitesses",
+      "structurationValueLabel": "6 vitesses, mono plateau, changement à la poignée"
+    },
+    {
+      "structurationTypeLabel": "Type de freins",
+      "structurationValueLabel": "V-Brake"
+    },
+    {
+      "structurationTypeLabel": "Taille de roue",
+      "structurationValueLabel": "700 (28 pouces)"
+    },
+    {
+      "structurationTypeLabel": "Pneus",
+      "structurationValueLabel": "pneus ballon 700x45C"
+    },
+    {
+      "structurationTypeLabel": "Éclairage",
+      "structurationValueLabel": "dynamo bouteille, avant et arrière"
+    },
+    {
+      "structurationTypeLabel": "Équipement",
+      "structurationValueLabel": "panier, porte-bagage, garde-boue, béquille, sonnette, carter de chaîne"
+    },
+    {
+      "structurationTypeLabel": "Poids (en kg)",
+      "structurationValueLabel": "19 kg"
+    },
+    {
+      "structurationTypeLabel": "Charge maximale",
+      "structurationValueLabel": "100 kg"
+    },
+    {
+      "structurationTypeLabel": "Tailles",
+      "structurationValueLabel": "3 tailles de cadre, de 145 à 195 cm"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "vélo de ville"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "name": "déplacements urbains"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "34cabccb-6ba5-5c91-a74d-4190621f3030",
+      "webLabel": "Vélo de ville ELOPS 520 cadre bas bleu clair bleu clair",
+      "colors": [
+        {
+          "colorLabel": "bleu clair",
+          "colorHexa": "#9cc4de"
+        }
+      ],
+      "availableOnline": true,
+      "sellableOnline": true,
+      "medias": {
+        "images": {
+          "product": [],
+          "context": []
+        }
+      },
+      "skus": [
+        {
+          "skuId": "b8bd5c65-5191-55b7-97c5-651d01a5b135",
+          "skuCode": "ville-elops520-1",
+          "size": "Taille non précisée",
+          "sizeValueLabel": "Taille non précisée",
+          "sizeValueSortOrder": "100",
+          "price": 349.0,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        }
+      ]
+    }
+  ],
+  "x_source": {
+    "retrieved": "2026-12-04",
+    "sources": [
+      {
+        "title": "Decathlon support – ELOPS 520 cadre bas (bleu clair, rouge, mint)",
+        "url": "https://support.decathlon.fr/elops-520-cadre-bas-bleu-clair"
+      },
+      {
+        "title": "Roulez Jeunesse – Decathlon Elops 520 (349 € prix public conseillé)",
+        "url": "https://shop.roulezjeunesse.com/products/decathlon-btwin-elops-520"
+      },
+      {
+        "title": "Transition Vélo – Decathlon Elops 520",
+        "url": "https://www.transitionvelo.com/produit/decathlon-elops-520"
+      },
+      {
+        "title": "Decathlon support – ELOPS 520 cadre bas rouge (pression des pneus)",
+        "url": "https://support.decathlon.fr/elops-520-cadre-bas-red"
+      }
+    ],
+    "caveats": [
+      "Prix public conseillé relevé chez un revendeur (Roulez Jeunesse).",
+      "Les noms des 3 tailles n'étaient pas indiqués."
+    ],
+    "color_hex_is_approximation": true,
+    "stock": "simulated"
+  },
+  "x_3d": {
+    "kind": "city",
+    "wheel": "700",
+    "tire_mm": 45,
+    "fork_travel_mm": 0,
+    "rear_travel_mm": 0,
+    "brakes": "vbrake",
+    "bar": "city",
+    "chainrings": 1,
+    "fenders": true,
+    "rack": true,
+    "basket": true,
+    "chainguard": true
+  },
+  "communicationWeight": "19 kg",
+  "maintenanceAdv": "Pression des pneus recommandée : 3,5 bars (confort) à 4,5 bars (rendement). Regonfler les pneus chaque mois."
+}

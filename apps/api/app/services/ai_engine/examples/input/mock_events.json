@@ -1,0 +1,61 @@
+[
+  {
+    "event_type": "search",
+    "event_id": "e1",
+    "timestamp": "2026-11-20T10:00:00Z",
+    "query": "velo gravel confortable debutant",
+    "sport": "cycling"
+  },
+  {
+    "event_type": "product_view",
+    "event_id": "e2",
+    "timestamp": "2026-11-21T10:00:00Z",
+    "sport": "cycling",
+    "product_id": "342976",
+    "product_type": "bike",
+    "product_level": "professional",
+    "tags": [
+      "gravel"
+    ]
+  },
+  {
+    "event_type": "product_view",
+    "event_id": "e3",
+    "timestamp": "2026-11-22T10:00:00Z",
+    "sport": "cycling",
+    "product_id": "MOCK-BIKE-01",
+    "product_type": "bike",
+    "product_level": "amateur",
+    "tags": [
+      "gravel"
+    ]
+  },
+  {
+    "event_type": "compare",
+    "event_id": "e4",
+    "timestamp": "2026-11-25T10:00:00Z",
+    "sport": "cycling",
+    "product_id": "MOCK-BIKE-03",
+    "product_type": "bike"
+  },
+  {
+    "event_type": "product_view",
+    "event_id": "e5",
+    "timestamp": "2026-11-27T10:00:00Z",
+    "sport": "tennis",
+    "product_id": "300219",
+    "product_type": "socks",
+    "product_level": "amateur"
+  },
+  {
+    "event_type": "preference_set",
+    "event_id": "e6",
+    "timestamp": "2026-11-28T10:00:00Z",
+    "budget_max": 1500,
+    "budget_sensitivity": "medium",
+    "interests": [
+      "confort",
+      "freins"
+    ]
+  }
+]

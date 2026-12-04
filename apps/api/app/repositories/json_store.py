@@ -12,6 +12,9 @@ COLLECTION_FILES = {
     "reviews": "reviews.json",
     "orders": "orders.json",
     "carts": "carts.json",
+    # account secrets live apart from public profiles and are git-ignored
+    "credentials": "credentials.json",
+    "sessions": "sessions.json",
 }
 
 Result = TypeVar("Result")

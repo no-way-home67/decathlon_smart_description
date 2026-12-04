@@ -1,0 +1,140 @@
+{
+  "supermodelId": "route-edr-af-105",
+  "webLabel": "Vélo de route EDR AF 105 noir",
+  "brandLabel": "VAN RYSEL",
+  "natureLabel": "vélo de route",
+  "catchline": "Vélo de route endurance en aluminium pour les sorties sportives, entre maniabilité et confort.",
+  "designedFor": "Les sorties sportives sur route.",
+  "description": "<p>Les sorties sportives sur route.</p>",
+  "availableOnline": true,
+  "sellableOnline": true,
+  "productBenefits": [
+    {
+      "productBenefitLabel": "précision",
+      "productBenefitValue": "Fourche carbone à pivot aluminium et groupe Shimano 105."
+    },
+    {
+      "productBenefitLabel": "efficacité",
+      "productBenefitValue": "Cadre aluminium à épaisseur variable, groupe Shimano 105, roues Fulcrum."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "Type de vélo",
+      "structurationValueLabel": "vélo de route endurance"
+    },
+    {
+      "structurationTypeLabel": "Matière du cadre de vélo",
+      "structurationValueLabel": "aluminium à épaisseur variable"
+    },
+    {
+      "structurationTypeLabel": "Poids du cadre",
+      "structurationValueLabel": "1450 à 1470 g en taille M"
+    },
+    {
+      "structurationTypeLabel": "Fourche",
+      "structurationValueLabel": "carbone, pivot aluminium, 640 g en taille M"
+    },
+    {
+      "structurationTypeLabel": "Nombre de vitesses",
+      "structurationValueLabel": "2 x 11 Shimano 105 R7000 (plateaux 50x34, cassette MicroShift 11-32)"
+    },
+    {
+      "structurationTypeLabel": "Type de freins",
+      "structurationValueLabel": "freins à patins Shimano 105 R7000"
+    },
+    {
+      "structurationTypeLabel": "Taille de roue",
+      "structurationValueLabel": "700 (28 pouces)"
+    },
+    {
+      "structurationTypeLabel": "Roues",
+      "structurationValueLabel": "Fulcrum Racing 6 aluminium"
+    },
+    {
+      "structurationTypeLabel": "Pneus",
+      "structurationValueLabel": "Michelin Lithion 2, 25 mm"
+    },
+    {
+      "structurationTypeLabel": "Poids (en kg)",
+      "structurationValueLabel": "8,8 kg en taille M"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "cyclisme sur route"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "name": "route"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "59510838-8d91-5f0c-a86a-164543515a04",
+      "webLabel": "Vélo de route EDR AF 105 noir noir",
+      "colors": [
+        {
+          "colorLabel": "noir",
+          "colorHexa": "#18191c"
+        }
+      ],
+      "availableOnline": true,
+      "sellableOnline": true,
+      "medias": {
+        "images": {
+          "product": [],
+          "context": []
+        }
+      },
+      "skus": [
+        {
+          "skuId": "1f1e3c57-9044-57ae-aff0-bb772f6dce42",
+          "skuCode": "route-edr-af-105-1",
+          "size": "Taille non précisée",
+          "sizeValueLabel": "Taille non précisée",
+          "sizeValueSortOrder": "100",
+          "price": 1180.0,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        }
+      ]
+    }
+  ],
+  "x_source": {
+    "retrieved": "2026-12-04",
+    "sources": [
+      {
+        "title": "Decathlon Ireland – Road Bike EDR AF 105 – Black (€1,180.00)",
+        "url": "https://www.decathlon.ie/p/305449-22048-road-bike-edr-af-105-black.html"
+      },
+      {
+        "title": "Transition Vélo – Decathlon Van Rysel EDR AF 105 (caractéristiques)",
+        "url": "https://www.transitionvelo.com/produit/decathlon-van-rysel-edr-af-105"
+      }
+    ],
+    "caveats": [
+      "Prix relevé sur decathlon.ie.",
+      "Les tailles disponibles n'étaient pas indiquées dans les sources."
+    ],
+    "color_hex_is_approximation": true,
+    "stock": "simulated"
+  },
+  "x_3d": {
+    "kind": "road",
+    "wheel": "700",
+    "tire_mm": 25,
+    "fork_travel_mm": 0,
+    "rear_travel_mm": 0,
+    "brakes": "rim",
+    "bar": "drop",
+    "chainrings": 2
+  },
+  "communicationWeight": "8.8 kg",
+  "guarantee": "Garantie à vie Van Rysel sur le cadre, le cintre et la potence"
+}

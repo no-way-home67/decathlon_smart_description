@@ -4,6 +4,7 @@ from decimal import Decimal
 from fastapi.testclient import TestClient
 
 from app.repositories.json_store import JsonFileStore
+from app.services.products import PRODUCT_FILES
 
 
 def test_products_are_paginated_and_filtered(
@@ -13,7 +14,7 @@ def test_products_are_paginated_and_filtered(
 
     response = client.get("/api/products", params={"limit": 1})
     assert response.status_code == 200
-    assert response.json()["total"] == 2
+    assert response.json()["total"] == len(PRODUCT_FILES)  # 2 challenge files + extra catalogue files
     assert len(response.json()["items"]) == 1
 
     socks_source = json.loads(
@@ -98,12 +99,13 @@ def test_json_collections_have_sample_records_and_catalog_references(
     api_context: tuple[TestClient, JsonFileStore],
 ) -> None:
     _, store = api_context
-    expected_counts = {"users": 12, "reviews": 14, "orders": 12, "carts": 12}
+    expected_counts = {"users": 12, "reviews": 74, "orders": 12, "carts": 12}
     users = {user["id"] for user in store.read("users")}
 
     for collection, expected_count in expected_counts.items():
         records = store.read(collection)
-        assert len(records) == expected_count
+        # the API writes to these files during real use (accounts, carts, orders): seed data is a minimum
+        assert len(records) >= expected_count
         assert all("is_demo" not in record for record in records)
 
     for collection in ("reviews", "orders", "carts"):

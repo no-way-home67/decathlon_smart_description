@@ -310,5 +310,129 @@
     "total": "2299.98",
     "currency": "EUR",
     "created_at": "2026-11-15T18:00:00+00:00"
+  },
+  {
+    "id": "900b8b2cb42142a6b70fc2baeac8f6c0",
+    "order_number": "DS-05C1B879EDEC",
+    "session_id": "smoke-81cc8f0d92b14ddc",
+    "user_id": "7bd16f3403774a57b38ebb9bbf8ec2d8",
+    "status": "confirmed",
+    "simulated": true,
+    "items": [
+      {
+        "product_id": "gravel",
+        "product_name": "Vélo gravel SRAM Apex 1x12v, GRVL AF Beige",
+        "variant_id": "7e2a685e-2a6b-4669-a387-6d4efe2663a3",
+        "variant_label": "XS",
+        "quantity": 1,
+        "unit_price": "1149.99",
+        "line_total": "1149.99",
+        "currency": "EUR"
+      }
+    ],
+    "subtotal": "1149.99",
+    "total": "1149.99",
+    "currency": "EUR",
+    "created_at": "2026-12-04T00:47:44.023266+00:00"
+  },
+  {
+    "id": "ecfbc59d1196431c99c0e2daa79ca786",
+    "order_number": "DS-B4AA6376FAA8",
+    "session_id": "web-f4a57306-03e0-4977-9ec9-f29ed8450b87",
+    "user_id": "seed-user-003",
+    "status": "confirmed",
+    "simulated": true,
+    "items": [
+      {
+        "product_id": "socks",
+        "product_name": "Chaussettes de sport hautes rs 100",
+        "variant_id": "234aa880-a2b5-4a13-8987-87dccd4d47de",
+        "variant_label": "35/38",
+        "quantity": 1,
+        "unit_price": "3.79",
+        "line_total": "3.79",
+        "currency": "EUR"
+      }
+    ],
+    "subtotal": "3.79",
+    "total": "3.79",
+    "currency": "EUR",
+    "created_at": "2026-12-04T02:22:36.078123+00:00",
+    "idempotency_key": "web-f4a57306-03e0-4977-9ec9-f29ed8450b87-checkout"
+  },
+  {
+    "id": "e50ce99d32314c72b2f68e05d71ad5ec",
+    "order_number": "DS-188ED8047FF0",
+    "session_id": "web-1ec90322-f911-4cac-a4bc-ebfb80a7bd97",
+    "user_id": "93244b59ea6a4955b8a011d114d2a761",
+    "status": "confirmed",
+    "simulated": true,
+    "items": [
+      {
+        "product_id": "ville-elops520",
+        "product_name": "Vélo de ville ELOPS 520 cadre bas bleu clair",
+        "variant_id": "b8bd5c65-5191-55b7-97c5-651d01a5b135",
+        "variant_label": "Taille non précisée",
+        "quantity": 1,
+        "unit_price": "349.0",
+        "line_total": "349.0",
+        "currency": "EUR"
+      }
+    ],
+    "subtotal": "349.0",
+    "total": "349.0",
+    "currency": "EUR",
+    "created_at": "2026-12-04T02:36:27.873436+00:00",
+    "idempotency_key": "web-1ec90322-f911-4cac-a4bc-ebfb80a7bd97-checkout"
+  },
+  {
+    "id": "526f56b851964df5a70fa768a2568f19",
+    "order_number": "DS-6A46BDD65BD5",
+    "session_id": "web-2ca0e65c-59f9-40b3-a20a-8e1e01a508ff",
+    "user_id": "93244b59ea6a4955b8a011d114d2a761",
+    "status": "confirmed",
+    "simulated": true,
+    "items": [
+      {
+        "product_id": "gravel",
+        "product_name": "Vélo gravel SRAM Apex 1x12v, GRVL AF Beige",
+        "variant_id": "7e2a685e-2a6b-4669-a387-6d4efe2663a3",
+        "variant_label": "XS",
+        "quantity": 1,
+        "unit_price": "1149.99",
+        "line_total": "1149.99",
+        "currency": "EUR"
+      }
+    ],
+    "subtotal": "1149.99",
+    "total": "1149.99",
+    "currency": "EUR",
+    "created_at": "2026-12-04T02:53:08.493580+00:00",
+    "idempotency_key": "web-2ca0e65c-59f9-40b3-a20a-8e1e01a508ff-checkout"
+  },
+  {
+    "id": "772d8cc467cf4a54896ed28a4dbab8db",
+    "order_number": "DS-362F5DA1C535",
+    "session_id": "web-d0045561-ea05-454f-a8f0-13e399545447",
+    "user_id": "93244b59ea6a4955b8a011d114d2a761",
+    "status": "confirmed",
+    "simulated": true,
+    "items": [
+      {
+        "product_id": "vtc-riverside500",
+        "product_name": "Vélo tout chemin RIVERSIDE 500 enjambement bas bleu tempête",
+        "variant_id": "f6f89114-5daa-5ef3-8f92-dcbb6cd9afb8",
+        "variant_label": "S",
+        "quantity": 1,
+        "unit_price": "349.99",
+        "line_total": "349.99",
+        "currency": "EUR"
+      }
+    ],
+    "subtotal": "349.99",
+    "total": "349.99",
+    "currency": "EUR",
+    "created_at": "2026-12-04T03:23:28.583975+00:00",
+    "idempotency_key": "web-d0045561-ea05-454f-a8f0-13e399545447-checkout"
   }
 ]

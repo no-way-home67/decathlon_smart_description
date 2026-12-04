@@ -1,0 +1,194 @@
+{
+  "supermodelId": "vtc-riverside500",
+  "webLabel": "Vélo tout chemin RIVERSIDE 500 enjambement bas bleu tempête",
+  "brandLabel": "RIVERSIDE",
+  "natureLabel": "VTC",
+  "catchline": "Vélo tout chemin conçu pour la route et les chemins, avec pneus mixtes et fourche suspendue.",
+  "designedFor": "Alterner trajets urbains et chemins, en randonnée ou au quotidien.",
+  "description": "<p>Alterner trajets urbains et chemins, en randonnée ou au quotidien.</p>",
+  "availableOnline": true,
+  "sellableOnline": true,
+  "productBenefits": [
+    {
+      "productBenefitLabel": "polyvalence",
+      "productBenefitValue": "Conçu pour route et chemin grâce à des pneus mixtes et une fourche suspendue."
+    },
+    {
+      "productBenefitLabel": "facilité d'utilisation",
+      "productBenefitValue": "Facile à enjamber, 9 vitesses et transmission mono plateau."
+    },
+    {
+      "productBenefitLabel": "confort",
+      "productBenefitValue": "Fourche à ressort de 60 mm pour les pavés et les chemins."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "Type de vélo",
+      "structurationValueLabel": "vélo tout chemin (VTC), enjambement bas"
+    },
+    {
+      "structurationTypeLabel": "Matière du cadre de vélo",
+      "structurationValueLabel": "aluminium 6061"
+    },
+    {
+      "structurationTypeLabel": "Suspension",
+      "structurationValueLabel": "fourche suspendue 60 mm, dureté réglable à la molette"
+    },
+    {
+      "structurationTypeLabel": "Nombre de vitesses",
+      "structurationValueLabel": "9 vitesses, mono plateau 36 dents, cassette MicroShift 11-36"
+    },
+    {
+      "structurationTypeLabel": "Type de freins",
+      "structurationValueLabel": "freins à disque mécaniques"
+    },
+    {
+      "structurationTypeLabel": "Taille de roue",
+      "structurationValueLabel": "700 (28 pouces), jantes double paroi"
+    },
+    {
+      "structurationTypeLabel": "Pneus",
+      "structurationValueLabel": "Btwin Trekking 38 mm"
+    },
+    {
+      "structurationTypeLabel": "Poids (en kg)",
+      "structurationValueLabel": "14,1 kg"
+    },
+    {
+      "structurationTypeLabel": "Charge maximale",
+      "structurationValueLabel": "100 kg"
+    },
+    {
+      "structurationTypeLabel": "Tailles",
+      "structurationValueLabel": "4 tailles, à partir de S (1,50 m à 1,65 m)"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "vélo tout chemin"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "name": "randonnée à vélo"
+    },
+    {
+      "name": "trajets urbains"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "f60d9828-27b6-5a42-8508-79dfc2ee79cd",
+      "webLabel": "Vélo tout chemin RIVERSIDE 500 enjambement bas bleu tempête bleu tempête",
+      "colors": [
+        {
+          "colorLabel": "bleu tempête",
+          "colorHexa": "#3c5a72"
+        }
+      ],
+      "availableOnline": true,
+      "sellableOnline": true,
+      "medias": {
+        "images": {
+          "product": [],
+          "context": []
+        }
+      },
+      "skus": [
+        {
+          "skuId": "f6f89114-5daa-5ef3-8f92-dcbb6cd9afb8",
+          "skuCode": "vtc-riverside500-1",
+          "size": "S",
+          "sizeValueLabel": "S",
+          "sizeValueSortOrder": "100",
+          "price": 349.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        },
+        {
+          "skuId": "570064be-d15e-5cae-9fa4-10d5f8ec6320",
+          "skuCode": "vtc-riverside500-2",
+          "size": "M",
+          "sizeValueLabel": "M",
+          "sizeValueSortOrder": "110",
+          "price": 349.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        },
+        {
+          "skuId": "789a4d01-e9f4-55b5-8bd9-6f43e0ef32c2",
+          "skuCode": "vtc-riverside500-3",
+          "size": "L",
+          "sizeValueLabel": "L",
+          "sizeValueSortOrder": "120",
+          "price": 349.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        },
+        {
+          "skuId": "059c645c-a241-5117-af60-a57133506aa3",
+          "skuCode": "vtc-riverside500-4",
+          "size": "XL",
+          "sizeValueLabel": "XL",
+          "sizeValueSortOrder": "130",
+          "price": 349.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        }
+      ]
+    }
+  ],
+  "x_source": {
+    "retrieved": "2026-12-04",
+    "sources": [
+      {
+        "title": "Decathlon Pro – Vélo tout chemin Riverside 500 enjambement bas bleu tempête (349,99 €)",
+        "url": "https://www.decathlonpro.fr/velo-tout-chemin-riverside-500-enjambement-bas-bleu-tempete-id-8669962.html"
+      },
+      {
+        "title": "Transition Vélo – Decathlon Riverside 500 (caractéristiques)",
+        "url": "https://www.transitionvelo.com/?p=25714"
+      },
+      {
+        "title": "Roulez Jeunesse – Decathlon Riverside 500",
+        "url": "https://shop.roulezjeunesse.com/products/decathlon-riverside-500"
+      }
+    ],
+    "caveats": [
+      "Prix relevé sur decathlonpro.fr.",
+      "Fiche technique relevée chez des revendeurs : à confirmer sur decathlon.fr."
+    ],
+    "color_hex_is_approximation": true,
+    "stock": "simulated"
+  },
+  "x_3d": {
+    "kind": "trekking",
+    "wheel": "700",
+    "tire_mm": 38,
+    "fork_travel_mm": 60,
+    "rear_travel_mm": 0,
+    "brakes": "disc",
+    "bar": "flat",
+    "chainrings": 1,
+    "step_through": true
+  },
+  "communicationWeight": "14.1 kg",
+  "guarantee": "Garantie à vie sur le cadre, la potence et le cintre"
+}

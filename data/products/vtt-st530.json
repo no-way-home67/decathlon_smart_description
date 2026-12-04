@@ -1,0 +1,187 @@
+{
+  "supermodelId": "vtt-st530",
+  "webLabel": "VTT semi-rigide 27,5\" ST 530 noir",
+  "brandLabel": "ROCKRIDER",
+  "natureLabel": "VTT semi-rigide",
+  "catchline": "VTT 27,5\" pour des randonnées VTT de 2 à 3 h, toute l'année.",
+  "designedFor": "Les randonnées VTT de 2 à 3 heures, toute l'année.",
+  "description": "<p>Les randonnées VTT de 2 à 3 heures, toute l'année.</p>",
+  "availableOnline": true,
+  "sellableOnline": true,
+  "productBenefits": [
+    {
+      "productBenefitLabel": "franchissement",
+      "productBenefitValue": "Fourche suspendue de 100 mm pour passer plus facilement les petits obstacles (racines, cailloux, pierres, boue)."
+    },
+    {
+      "productBenefitLabel": "légèreté",
+      "productBenefitValue": "Cadre en aluminium 6061 de 2,1 kg en taille M."
+    },
+    {
+      "productBenefitLabel": "polyvalence",
+      "productBenefitValue": "Cadre unisexe à tube supérieur très incliné."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "Type de vélo",
+      "structurationValueLabel": "VTT semi-rigide"
+    },
+    {
+      "structurationTypeLabel": "Taille de roue",
+      "structurationValueLabel": "27,5 pouces"
+    },
+    {
+      "structurationTypeLabel": "Suspension",
+      "structurationValueLabel": "fourche suspendue 100 mm"
+    },
+    {
+      "structurationTypeLabel": "Matière du cadre de vélo",
+      "structurationValueLabel": "aluminium 6061"
+    },
+    {
+      "structurationTypeLabel": "Poids du cadre",
+      "structurationValueLabel": "2,1 kg en taille M"
+    },
+    {
+      "structurationTypeLabel": "Tailles",
+      "structurationValueLabel": "de S (1,50 m) à XL (2,00 m)"
+    },
+    {
+      "structurationTypeLabel": "Type de freins",
+      "structurationValueLabel": "freins à disque hydrauliques"
+    },
+    {
+      "structurationTypeLabel": "Transmission",
+      "structurationValueLabel": "mono plateau"
+    },
+    {
+      "structurationTypeLabel": "Équipement",
+      "structurationValueLabel": "sonnette, éclairage, catadioptres de roue, pédales plates Rockrider"
+    },
+    {
+      "structurationTypeLabel": "Potence",
+      "structurationValueLabel": "aluminium, 70 mm (S), 80 mm (M/L), 90 mm (XL), réglable en hauteur sur 5 positions"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "vélo tout terrain"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "name": "VTT randonnée"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "7c3ddb0e-e7ef-5a79-ac48-b1661e7915f5",
+      "webLabel": "VTT semi-rigide 27,5\" ST 530 noir noir",
+      "colors": [
+        {
+          "colorLabel": "noir",
+          "colorHexa": "#1c1d20"
+        }
+      ],
+      "availableOnline": true,
+      "sellableOnline": true,
+      "medias": {
+        "images": {
+          "product": [],
+          "context": []
+        }
+      },
+      "skus": [
+        {
+          "skuId": "34f11e09-020e-5f66-b54e-9e61208139bc",
+          "skuCode": "vtt-st530-1",
+          "size": "S",
+          "sizeValueLabel": "S",
+          "sizeValueSortOrder": "100",
+          "price": 399.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        },
+        {
+          "skuId": "9dcd0d0e-0725-5167-8143-6af8bbd2f31e",
+          "skuCode": "vtt-st530-2",
+          "size": "M",
+          "sizeValueLabel": "M",
+          "sizeValueSortOrder": "110",
+          "price": 399.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        },
+        {
+          "skuId": "12e7137b-fe27-5d58-969e-15bb06c10e50",
+          "skuCode": "vtt-st530-3",
+          "size": "L",
+          "sizeValueLabel": "L",
+          "sizeValueSortOrder": "120",
+          "price": 399.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        },
+        {
+          "skuId": "48f5d033-1a01-582b-b5e7-b9883d0ff6b0",
+          "skuCode": "vtt-st530-4",
+          "size": "XL",
+          "sizeValueLabel": "XL",
+          "sizeValueSortOrder": "130",
+          "price": 399.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        }
+      ]
+    }
+  ],
+  "x_source": {
+    "retrieved": "2026-12-04",
+    "sources": [
+      {
+        "title": "Decathlon Malta – 27.5\" Mountain Bike ST 530 – Black (€399.99)",
+        "url": "https://www.decathlon.mt/p/311274-315605-275-mountain-bike-st-530-black.html"
+      },
+      {
+        "title": "Decathlon Ireland – 27.5\" mountain bike ST 530",
+        "url": "https://www.decathlon.ie/p/311274-465741-275-mountain-bike-st-530-grey.html"
+      },
+      {
+        "title": "Decathlon support – ST 530 HDB (refs 8582845…, frein hydraulique, mono plateau)",
+        "url": "https://support.decathlon.co.uk/rockrider-st-530-hdb-2021"
+      }
+    ],
+    "caveats": [
+      "Prix relevé sur decathlon.mt (Malte).",
+      "Les versions plus récentes peuvent avoir des freins mécaniques."
+    ],
+    "color_hex_is_approximation": true,
+    "stock": "simulated"
+  },
+  "x_3d": {
+    "kind": "mtb_hardtail",
+    "wheel": "27.5",
+    "fork_travel_mm": 100,
+    "rear_travel_mm": 0,
+    "brakes": "disc",
+    "bar": "flat",
+    "chainrings": 1
+  }
+}

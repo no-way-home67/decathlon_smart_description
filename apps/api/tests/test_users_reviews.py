@@ -65,7 +65,7 @@ def test_reviews_are_filtered_and_new_reviews_are_unverified(
     response = client.get("/api/reviews", params={"product_id": "socks"})
 
     assert response.status_code == 200
-    assert response.json()["total"] == 8
+    assert response.json()["total"] == 38
     assert response.json()["average_rating"] is not None
     assert all(not review["verified_purchase"] for review in response.json()["items"])
 

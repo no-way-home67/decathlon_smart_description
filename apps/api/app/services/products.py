@@ -10,17 +10,34 @@ from pydantic import ValidationError
 
 from app.models.product import ProductDetail, ProductSummary
 
-PRODUCT_FILES = {
+from app.core.config import PRODUCTS_DIR
+
+BASE_PRODUCT_FILES = {
     "socks": "chaussettes.json",
     "gravel": "velo.json",
 }
+_EXTRA_ID = re.compile(r"^[a-z0-9][a-z0-9-]{1,60}$")
+
+
+def _discover_product_files(products_dir: Path) -> dict[str, str]:
+    """The two challenge files plus any extra catalogue file ``<id>.json`` in data/products."""
+    files = dict(BASE_PRODUCT_FILES)
+    known = set(files.values())
+    if products_dir.is_dir():
+        for path in sorted(products_dir.glob("*.json")):
+            if path.name not in known and _EXTRA_ID.match(path.stem):
+                files[path.stem] = path.name
+    return files
+
+
+PRODUCT_FILES = _discover_product_files(PRODUCTS_DIR)
 
 
 class ProductDataError(Exception):
     pass
 
 
-@lru_cache(maxsize=2)
+@lru_cache(maxsize=128)
 def read_product_source(data_dir: Path, product_id: str) -> dict[str, Any]:
     try:
         filename = PRODUCT_FILES[product_id]

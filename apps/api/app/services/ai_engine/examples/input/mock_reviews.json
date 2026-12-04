@@ -1,0 +1,111 @@
+[
+  {
+    "review_id": "MOCK-r01",
+    "product_id": "342976",
+    "rating": 5,
+    "text": "Super vélo gravel, très confortable sur les chemins. Les freins hydrauliques sont puissants et sûrs.",
+    "tags": [
+      "confort",
+      "freins"
+    ],
+    "reviewer_level": "amateur",
+    "reviewer_sport": "cycling",
+    "helpful_count": 14,
+    "verified_purchase": true,
+    "date": "2026-01-10T10:00:00Z",
+    "source": "MOCK"
+  },
+  {
+    "review_id": "MOCK-r02",
+    "product_id": "342976",
+    "rating": 4,
+    "text": "Bon rapport qualité prix pour débuter le gravel. Transmission 12 vitesses agréable, je recommande.",
+    "tags": [
+      "debutant",
+      "transmission"
+    ],
+    "reviewer_level": "amateur",
+    "reviewer_sport": "cycling",
+    "helpful_count": 9,
+    "verified_purchase": true,
+    "date": "2026-02-11T10:00:00Z",
+    "source": "MOCK"
+  },
+  {
+    "review_id": "MOCK-r03",
+    "product_id": "342976",
+    "rating": 5,
+    "text": "Utilisé pour mes sorties longues en bikepacking: cadre aluminium rigide, bonne stabilité avec chargement.",
+    "tags": [
+      "bikepacking",
+      "stabilite"
+    ],
+    "reviewer_level": "professional",
+    "reviewer_sport": "cycling",
+    "helpful_count": 6,
+    "verified_purchase": true,
+    "date": "2026-03-12T10:00:00Z",
+    "source": "MOCK"
+  },
+  {
+    "review_id": "MOCK-r04",
+    "product_id": "342976",
+    "rating": 2,
+    "text": "Le vélo est un peu lourd en montée et la selle d'origine est inconfortable sur longue distance.",
+    "tags": [
+      "poids",
+      "selle"
+    ],
+    "reviewer_level": "professional",
+    "reviewer_sport": "cycling",
+    "helpful_count": 11,
+    "verified_purchase": true,
+    "date": "2026-04-13T10:00:00Z",
+    "source": "MOCK"
+  },
+  {
+    "review_id": "MOCK-r05",
+    "product_id": "342976",
+    "rating": 3,
+    "text": "Correct pour le prix, mais les pneus de série manquent d'adhérence sur terrain humide.",
+    "tags": [
+      "pneus",
+      "adherence"
+    ],
+    "reviewer_level": "amateur",
+    "reviewer_sport": "cycling",
+    "helpful_count": 4,
+    "verified_purchase": false,
+    "date": "2026-05-14T10:00:00Z",
+    "source": "MOCK"
+  },
+  {
+    "review_id": "MOCK-r06",
+    "product_id": "342976",
+    "rating": 5,
+    "text": "Parfait.",
+    "tags": [],
+    "reviewer_level": null,
+    "reviewer_sport": "cycling",
+    "helpful_count": 0,
+    "verified_purchase": false,
+    "date": "2026-06-15T10:00:00Z",
+    "source": "MOCK"
+  },
+  {
+    "review_id": "MOCK-r07",
+    "product_id": "342976",
+    "rating": 4,
+    "text": "Geometry is comfortable and the disc brakes work well in the rain. Assembly took a while.",
+    "tags": [
+      "freins",
+      "confort"
+    ],
+    "reviewer_level": "amateur",
+    "reviewer_sport": "cycling",
+    "helpful_count": 3,
+    "verified_purchase": true,
+    "date": "2026-07-16T10:00:00Z",
+    "source": "MOCK"
+  }
+]

@@ -1,0 +1,370 @@
+[
+  {
+    "product_id": "MOCK-HELMET-01",
+    "name": "Casque vélo route et gravel",
+    "product_type": "helmet",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "all",
+    "price": {
+      "min": 39.99,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.5,
+      "count": 120
+    },
+    "compatible_with": [],
+    "data_source": "MOCK"
+  },
+  {
+    "product_id": "MOCK-HELMET-02",
+    "name": "Casque vélo premium",
+    "product_type": "helmet",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "all",
+    "price": {
+      "min": 89.99,
+      "currency": "EUR"
+    },
+    "available": false,
+    "rating": {
+      "average": 4.5,
+      "count": 120
+    },
+    "compatible_with": [],
+    "data_source": "MOCK"
+  },
+  {
+    "product_id": "MOCK-LIGHT-01",
+    "name": "Éclairage vélo avant USB",
+    "product_type": "bike_light",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "all",
+    "price": {
+      "min": 19.99,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.4,
+      "count": 80
+    },
+    "compatible_with": [],
+    "data_source": "MOCK"
+  },
+  {
+    "product_id": "MOCK-PUMP-01",
+    "name": "Pompe à pied haute pression",
+    "product_type": "pump",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "all",
+    "price": {
+      "min": 24.99,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.5,
+      "count": 120
+    },
+    "compatible_with": [
+      "bike"
+    ],
+    "data_source": "MOCK"
+  },
+  {
+    "product_id": "MOCK-PUMP-02",
+    "name": "Mini pompe",
+    "product_type": "pump",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "all",
+    "price": {
+      "min": 12.99,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.5,
+      "count": 120
+    },
+    "compatible_with": [],
+    "data_source": "MOCK"
+  },
+  {
+    "product_id": "MOCK-BAG-01",
+    "name": "Sacoche de selle",
+    "product_type": "bike_bag",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "all",
+    "price": {
+      "min": 14.99,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.5,
+      "count": 120
+    },
+    "compatible_with": [
+      "wheel_size:26"
+    ],
+    "data_source": "MOCK"
+  },
+  {
+    "product_id": "MOCK-TIRE-01",
+    "name": "Pneu gravel 700x40",
+    "product_type": "tire",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "all",
+    "price": {
+      "min": 29.99,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.3,
+      "count": 35
+    },
+    "compatible_with": [
+      "wheel_size:700"
+    ],
+    "data_source": "MOCK"
+  },
+  {
+    "product_id": "MOCK-GLOVES-01",
+    "name": "Gants vélo",
+    "product_type": "gloves",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "all",
+    "price": {
+      "min": 16.99,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.5,
+      "count": 120
+    },
+    "compatible_with": [],
+    "data_source": "MOCK"
+  },
+  {
+    "product_id": "MOCK-BOTTLE-01",
+    "name": "Gourde vélo 750 ml",
+    "product_type": "bottle",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "all",
+    "price": {
+      "min": 5.99,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.6,
+      "count": 300
+    },
+    "compatible_with": [],
+    "data_source": "MOCK"
+  },
+  {
+    "product_id": "MOCK-SHORTS-01",
+    "name": "Cuissard gravel",
+    "product_type": "shorts",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "professional",
+    "price": {
+      "min": 44.99,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.5,
+      "count": 120
+    },
+    "compatible_with": [],
+    "data_source": "MOCK"
+  },
+  {
+    "product_id": "MOCK-TOOL-01",
+    "name": "Kit de réparation crevaison",
+    "product_type": "repair_kit",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "all",
+    "price": {
+      "min": 9.99,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.7,
+      "count": 400
+    },
+    "compatible_with": [],
+    "data_source": "MOCK"
+  },
+  {
+    "product_id": "MOCK-BIKE-01",
+    "name": "Vélo gravel aluminium entrée de gamme",
+    "product_type": "bike",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "amateur",
+    "price": {
+      "min": 699.0,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.5,
+      "count": 120
+    },
+    "compatible_with": [],
+    "data_source": "MOCK",
+    "product_subtype": "gravel"
+  },
+  {
+    "product_id": "MOCK-BIKE-02",
+    "name": "Vélo gravel carbone",
+    "product_type": "bike",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "professional",
+    "price": {
+      "min": 2199.0,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.5,
+      "count": 120
+    },
+    "compatible_with": [],
+    "data_source": "MOCK",
+    "product_subtype": "gravel"
+  },
+  {
+    "product_id": "MOCK-BIKE-03",
+    "name": "Vélo gravel acier",
+    "product_type": "bike",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "all",
+    "price": {
+      "min": 1299.0,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.5,
+      "count": 120
+    },
+    "compatible_with": [],
+    "data_source": "MOCK",
+    "product_subtype": "gravel"
+  },
+  {
+    "product_id": "MOCK-BALLS-01",
+    "name": "Balles de tennis x3",
+    "product_type": "tennis_balls",
+    "sport": "tennis",
+    "sports": [
+      "tennis"
+    ],
+    "target_expertise": "all",
+    "price": {
+      "min": 7.99,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.5,
+      "count": 120
+    },
+    "compatible_with": [],
+    "data_source": "MOCK"
+  },
+  {
+    "product_id": "MOCK-SECOND-01",
+    "name": "Vélo gravel reconditionné",
+    "product_type": "bike",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "all",
+    "price": {
+      "min": 649.0,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.5,
+      "count": 120
+    },
+    "compatible_with": [],
+    "data_source": "MOCK",
+    "product_subtype": "gravel",
+    "is_second_life": true
+  },
+  {
+    "product_id": "MOCK-ROCK-01",
+    "name": "Chaussettes tennis",
+    "product_type": "socks",
+    "sport": "tennis",
+    "sports": [
+      "tennis"
+    ],
+    "target_expertise": "all",
+    "price": {
+      "min": 9.99,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.5,
+      "count": 120
+    },
+    "compatible_with": [],
+    "data_source": "MOCK"
+  }
+]

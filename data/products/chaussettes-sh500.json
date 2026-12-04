@@ -1,0 +1,130 @@
+{
+  "supermodelId": "chaussettes-sh500",
+  "webLabel": "Chaussettes chaudes de randonnée mi-hautes (2 paires) adulte, SH500",
+  "brandLabel": "QUECHUA",
+  "natureLabel": "chaussettes de randonnée",
+  "catchline": "Chaussettes chaudes de randonnée mi-hautes, vendues par 2 paires.",
+  "designedFor": "La randonnée par temps froid.",
+  "description": "<p>La randonnée par temps froid.</p>",
+  "availableOnline": true,
+  "sellableOnline": true,
+  "productBenefits": [],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "Type",
+      "structurationValueLabel": "chaussettes chaudes de randonnée"
+    },
+    {
+      "structurationTypeLabel": "Hauteur",
+      "structurationValueLabel": "mi-hautes"
+    },
+    {
+      "structurationTypeLabel": "Conditionnement",
+      "structurationValueLabel": "2 paires"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "randonnée"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "name": "randonnée"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "d851ebca-20c0-528e-a2c7-e54ee67aa500",
+      "webLabel": "Chaussettes chaudes de randonnée mi-hautes (2 paires) adulte, SH500 noir",
+      "colors": [
+        {
+          "colorLabel": "noir",
+          "colorHexa": "#1c1c1e"
+        }
+      ],
+      "availableOnline": true,
+      "sellableOnline": true,
+      "medias": {
+        "images": {
+          "product": [],
+          "context": []
+        }
+      },
+      "skus": [
+        {
+          "skuId": "44df038c-172c-5587-af9c-e8fca562fb00",
+          "skuCode": "chaussettes-sh500-1",
+          "size": "Taille unique",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "100",
+          "price": 14.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        }
+      ]
+    },
+    {
+      "modelId": "d851ebca-20c0-528e-a2c7-e54ee67aa501",
+      "webLabel": "Chaussettes chaudes de randonnée mi-hautes (2 paires) adulte, SH500 vert olive",
+      "colors": [
+        {
+          "colorLabel": "vert olive",
+          "colorHexa": "#6b7a3a"
+        }
+      ],
+      "availableOnline": true,
+      "sellableOnline": true,
+      "medias": {
+        "images": {
+          "product": [],
+          "context": []
+        }
+      },
+      "skus": [
+        {
+          "skuId": "44df038c-172c-5587-af9c-e8fca562fb01",
+          "skuCode": "chaussettes-sh500-2",
+          "size": "Taille unique",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "100",
+          "price": 14.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        }
+      ]
+    }
+  ],
+  "x_source": {
+    "retrieved": "2026-12-04",
+    "sources": [
+      {
+        "title": "Decathlon.fr – Chaussettes mi-hautes (SH500 noir, 14,99 €, 4,7/5, 6 561 avis)",
+        "url": "https://www.decathlon.fr/femme/chaussettes-mi-hautes"
+      },
+      {
+        "title": "Decathlon Belgique – SH500 vert olive (nouveau, 7 couleurs)",
+        "url": "https://www.decathlon.be/fr/homme/sports?from=520"
+      }
+    ],
+    "caveats": [
+      "Tailles non relevées : taille unique et stock simulés pour le prototype.",
+      "Prix et avis relevés sur les listings publics cités : ils peuvent différer sur decathlon.fr.",
+      "Le listing annonce 6 à 7 couleurs : seules les couleurs nommées sont reprises."
+    ],
+    "color_hex_is_approximation": true,
+    "stock": "simulated"
+  },
+  "reviews": {
+    "notation": 4.7,
+    "count": 6561
+  }
+}

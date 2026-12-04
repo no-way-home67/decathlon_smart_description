@@ -1,0 +1,218 @@
+[
+  {
+    "_id": "a00000000000000000000001",
+    "first_name": "Amine",
+    "last_name": "Ben Salem",
+    "email": "demo.u01@example.com",
+    "preferred_language": "fr",
+    "experience_level": "intermediate",
+    "sporting_goals": [
+      "adventure",
+      "fitness"
+    ],
+    "interests": [
+      "cycling",
+      "gravel"
+    ],
+    "is_demo": true,
+    "created_at": "2026-12-03T10:00:00Z",
+    "updated_at": "2026-12-03T10:00:00Z"
+  },
+  {
+    "_id": "a00000000000000000000002",
+    "first_name": "Sarra",
+    "last_name": "Trabelsi",
+    "email": "demo.u02@example.com",
+    "preferred_language": "fr",
+    "experience_level": "beginner",
+    "sporting_goals": [
+      "fitness"
+    ],
+    "interests": [
+      "cycling"
+    ],
+    "is_demo": true,
+    "created_at": "2026-12-03T10:00:00Z",
+    "updated_at": "2026-12-03T10:00:00Z"
+  },
+  {
+    "_id": "a00000000000000000000003",
+    "first_name": "Karim",
+    "last_name": "Haddad",
+    "email": "demo.u03@example.com",
+    "preferred_language": "fr",
+    "experience_level": "expert",
+    "sporting_goals": [
+      "performance",
+      "adventure"
+    ],
+    "interests": [
+      "cycling",
+      "gravel",
+      "bikepacking"
+    ],
+    "is_demo": true,
+    "created_at": "2026-12-03T10:00:00Z",
+    "updated_at": "2026-12-03T10:00:00Z"
+  },
+  {
+    "_id": "a00000000000000000000004",
+    "first_name": "Nour",
+    "last_name": "Jaziri",
+    "email": "demo.u04@example.com",
+    "preferred_language": "ar",
+    "experience_level": "beginner",
+    "sporting_goals": [
+      "fitness"
+    ],
+    "interests": [
+      "cycling",
+      "running"
+    ],
+    "is_demo": true,
+    "created_at": "2026-12-03T10:00:00Z",
+    "updated_at": "2026-12-03T10:00:00Z"
+  },
+  {
+    "_id": "a00000000000000000000005",
+    "first_name": "Yassine",
+    "last_name": "Mejri",
+    "email": "demo.u05@example.com",
+    "preferred_language": "fr",
+    "experience_level": "intermediate",
+    "sporting_goals": [
+      "commute"
+    ],
+    "interests": [
+      "cycling"
+    ],
+    "is_demo": true,
+    "created_at": "2026-12-03T10:00:00Z",
+    "updated_at": "2026-12-03T10:00:00Z"
+  },
+  {
+    "_id": "a00000000000000000000006",
+    "first_name": "Leila",
+    "last_name": "Chaabane",
+    "email": "demo.u06@example.com",
+    "preferred_language": "en",
+    "experience_level": "intermediate",
+    "sporting_goals": [
+      "adventure"
+    ],
+    "interests": [
+      "cycling",
+      "hiking"
+    ],
+    "is_demo": true,
+    "created_at": "2026-12-03T10:00:00Z",
+    "updated_at": "2026-12-03T10:00:00Z"
+  },
+  {
+    "_id": "a00000000000000000000007",
+    "first_name": "Omar",
+    "last_name": "Gharbi",
+    "email": "demo.u07@example.com",
+    "preferred_language": "fr",
+    "experience_level": "expert",
+    "sporting_goals": [
+      "performance"
+    ],
+    "interests": [
+      "cycling",
+      "road"
+    ],
+    "is_demo": true,
+    "created_at": "2026-12-03T10:00:00Z",
+    "updated_at": "2026-12-03T10:00:00Z"
+  },
+  {
+    "_id": "a00000000000000000000008",
+    "first_name": "Ines",
+    "last_name": "Bouazizi",
+    "email": "demo.u08@example.com",
+    "preferred_language": "fr",
+    "experience_level": "beginner",
+    "sporting_goals": [
+      "fitness"
+    ],
+    "interests": [
+      "tennis"
+    ],
+    "is_demo": true,
+    "created_at": "2026-12-03T10:00:00Z",
+    "updated_at": "2026-12-03T10:00:00Z"
+  },
+  {
+    "_id": "a00000000000000000000009",
+    "first_name": "Walid",
+    "last_name": "Kefi",
+    "email": "demo.u09@example.com",
+    "preferred_language": "fr",
+    "experience_level": "intermediate",
+    "sporting_goals": [
+      "fitness"
+    ],
+    "interests": [
+      "tennis",
+      "padel"
+    ],
+    "is_demo": true,
+    "created_at": "2026-12-03T10:00:00Z",
+    "updated_at": "2026-12-03T10:00:00Z"
+  },
+  {
+    "_id": "a0000000000000000000000a",
+    "first_name": "Mariem",
+    "last_name": "Zouari",
+    "email": "demo.u10@example.com",
+    "preferred_language": "fr",
+    "experience_level": "expert",
+    "sporting_goals": [
+      "performance"
+    ],
+    "interests": [
+      "tennis",
+      "squash"
+    ],
+    "is_demo": true,
+    "created_at": "2026-12-03T10:00:00Z",
+    "updated_at": "2026-12-03T10:00:00Z"
+  },
+  {
+    "_id": "a0000000000000000000000b",
+    "first_name": "Hedi",
+    "last_name": "Rekik",
+    "email": "demo.u11@example.com",
+    "preferred_language": "en",
+    "experience_level": "beginner",
+    "sporting_goals": [
+      "fitness"
+    ],
+    "interests": [
+      "running",
+      "tennis"
+    ],
+    "is_demo": true,
+    "created_at": "2026-12-03T10:00:00Z",
+    "updated_at": "2026-12-03T10:00:00Z"
+  },
+  {
+    "_id": "a0000000000000000000000c",
+    "first_name": "Aya",
+    "last_name": "Dridi",
+    "email": "demo.u12@example.com",
+    "preferred_language": "ar",
+    "experience_level": "intermediate",
+    "sporting_goals": [
+      "fitness"
+    ],
+    "interests": [
+      "badminton",
+      "tennis"
+    ],
+    "is_demo": true,
+    "created_at": "2026-12-03T10:00:00Z",
+    "updated_at": "2026-12-03T10:00:00Z"
+  }
+]

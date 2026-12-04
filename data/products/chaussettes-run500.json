@@ -1,0 +1,172 @@
+{
+  "supermodelId": "chaussettes-run500",
+  "webLabel": "Lot de 2 paires de chaussettes de running RUN500 épaisses mid",
+  "brandLabel": "KIPRUN",
+  "natureLabel": "chaussettes de running",
+  "catchline": "Chaussettes de running épaisses mi-mollet pour la course à pied.",
+  "designedFor": "Les sorties de course à pied.",
+  "description": "<p>Les sorties de course à pied.</p>",
+  "availableOnline": true,
+  "sellableOnline": true,
+  "productBenefits": [
+    {
+      "productBenefitLabel": "confort",
+      "productBenefitValue": "Tricotées avec de fines bouclettes pour le confort des zones du pied sollicitées en course."
+    },
+    {
+      "productBenefitLabel": "prix",
+      "productBenefitValue": "Fil en coton et tricotage fin et aéré, pensées pour la course à petit budget."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "Type",
+      "structurationValueLabel": "chaussettes de running"
+    },
+    {
+      "structurationTypeLabel": "Hauteur",
+      "structurationValueLabel": "mi-mollet"
+    },
+    {
+      "structurationTypeLabel": "Conditionnement",
+      "structurationValueLabel": "lot de 2 paires"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "course à pied"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "name": "running"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "ab83e834-a0ca-5ce5-9c0a-a97a76853d00",
+      "webLabel": "Lot de 2 paires de chaussettes de running RUN500 épaisses mid noir",
+      "colors": [
+        {
+          "colorLabel": "noir",
+          "colorHexa": "#1c1c1e"
+        }
+      ],
+      "availableOnline": true,
+      "sellableOnline": true,
+      "medias": {
+        "images": {
+          "product": [],
+          "context": []
+        }
+      },
+      "skus": [
+        {
+          "skuId": "f3f8f6d5-1526-5414-be48-13eb799f1800",
+          "skuCode": "chaussettes-run500-1",
+          "size": "Taille unique",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "100",
+          "price": 6.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        }
+      ]
+    },
+    {
+      "modelId": "ab83e834-a0ca-5ce5-9c0a-a97a76853d01",
+      "webLabel": "Lot de 2 paires de chaussettes de running RUN500 épaisses mid bleu",
+      "colors": [
+        {
+          "colorLabel": "bleu",
+          "colorHexa": "#2f5fb3"
+        }
+      ],
+      "availableOnline": true,
+      "sellableOnline": true,
+      "medias": {
+        "images": {
+          "product": [],
+          "context": []
+        }
+      },
+      "skus": [
+        {
+          "skuId": "f3f8f6d5-1526-5414-be48-13eb799f1801",
+          "skuCode": "chaussettes-run500-2",
+          "size": "Taille unique",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "100",
+          "price": 6.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        }
+      ]
+    },
+    {
+      "modelId": "ab83e834-a0ca-5ce5-9c0a-a97a76853d02",
+      "webLabel": "Lot de 2 paires de chaussettes de running RUN500 épaisses mid turquoise",
+      "colors": [
+        {
+          "colorLabel": "turquoise",
+          "colorHexa": "#2bb5c0"
+        }
+      ],
+      "availableOnline": true,
+      "sellableOnline": true,
+      "medias": {
+        "images": {
+          "product": [],
+          "context": []
+        }
+      },
+      "skus": [
+        {
+          "skuId": "f3f8f6d5-1526-5414-be48-13eb799f1802",
+          "skuCode": "chaussettes-run500-3",
+          "size": "Taille unique",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "100",
+          "price": 6.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        }
+      ]
+    }
+  ],
+  "x_source": {
+    "retrieved": "2026-12-04",
+    "sources": [
+      {
+        "title": "Decathlon.fr – Chaussettes KIPRUN (RUN500 épaisses mid, 6,99 €)",
+        "url": "https://www.decathlon.fr/vc/chaussettes-kiprun"
+      },
+      {
+        "title": "Decathlon Belgique – RUN500 épaisses mid noires (4,8/5, 12 475 avis, 3 couleurs)",
+        "url": "https://www.decathlon.be/fr/femme/sport?from=760"
+      }
+    ],
+    "caveats": [
+      "Tailles non relevées : taille unique et stock simulés pour le prototype.",
+      "Prix et avis relevés sur les listings publics cités : ils peuvent différer sur decathlon.fr."
+    ],
+    "color_hex_is_approximation": true,
+    "stock": "simulated"
+  },
+  "reviews": {
+    "notation": 4.8,
+    "count": 11091
+  }
+}

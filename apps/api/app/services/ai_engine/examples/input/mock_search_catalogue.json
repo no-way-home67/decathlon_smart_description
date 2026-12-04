@@ -1,0 +1,149 @@
+[
+  {
+    "product_id": "MOCK-S-VTT-01",
+    "name": "VTT débutant rigide ST 100",
+    "product_type": "bike",
+    "product_subtype": "mountain",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "amateur",
+    "price": {
+      "min": 349,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.5,
+      "count": 100
+    },
+    "data_source": "MOCK"
+  },
+  {
+    "product_id": "MOCK-S-VTT-02",
+    "name": "VTT semi-rigide XC 500",
+    "product_type": "bike",
+    "product_subtype": "mountain",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "all",
+    "price": {
+      "min": 799,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.5,
+      "count": 100
+    },
+    "data_source": "MOCK"
+  },
+  {
+    "product_id": "MOCK-S-VTT-03",
+    "name": "VTT carbone compétition XC 900",
+    "product_type": "bike",
+    "product_subtype": "mountain",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "professional",
+    "price": {
+      "min": 2999,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.5,
+      "count": 100
+    },
+    "data_source": "MOCK"
+  },
+  {
+    "product_id": "MOCK-S-ROAD-01",
+    "name": "Vélo de course route entrée de gamme",
+    "product_type": "bike",
+    "product_subtype": "road",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "amateur",
+    "price": {
+      "min": 599,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.5,
+      "count": 100
+    },
+    "data_source": "MOCK"
+  },
+  {
+    "product_id": "MOCK-S-ROAD-02",
+    "name": "Vélo de course carbone compétition",
+    "product_type": "bike",
+    "product_subtype": "road",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "professional",
+    "price": {
+      "min": 3499,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.5,
+      "count": 100
+    },
+    "data_source": "MOCK"
+  },
+  {
+    "product_id": "MOCK-S-CITY-01",
+    "name": "Vélo de ville confort",
+    "product_type": "bike",
+    "product_subtype": "city",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "amateur",
+    "price": {
+      "min": 279,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.5,
+      "count": 100
+    },
+    "data_source": "MOCK"
+  },
+  {
+    "product_id": "MOCK-S-GRAVEL-01",
+    "name": "Vélo gravel aluminium",
+    "product_type": "bike",
+    "product_subtype": "gravel",
+    "sport": "cycling",
+    "sports": [
+      "cycling"
+    ],
+    "target_expertise": "all",
+    "price": {
+      "min": 1099,
+      "currency": "EUR"
+    },
+    "available": true,
+    "rating": {
+      "average": 4.5,
+      "count": 100
+    },
+    "data_source": "MOCK"
+  }
+]

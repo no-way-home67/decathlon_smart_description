@@ -1,0 +1,211 @@
+{
+  "supermodelId": "vtt-feel700s",
+  "webLabel": "VTT tout suspendu All Mountain FEEL 700 S vert",
+  "brandLabel": "ROCKRIDER",
+  "natureLabel": "VTT tout suspendu",
+  "catchline": "VTT tout suspendu All Mountain pour les singletracks techniques et cassants.",
+  "designedFor": "Les vététistes qui enchaînent montées et descentes techniques en All Mountain.",
+  "description": "<p>Les vététistes qui enchaînent montées et descentes techniques en All Mountain.</p>",
+  "availableOnline": true,
+  "sellableOnline": true,
+  "productBenefits": [
+    {
+      "productBenefitLabel": "amorti",
+      "productBenefitValue": "Fourche RockShox 140 mm et amortisseur 130 mm pour garder le grip sur les sentiers cassants."
+    },
+    {
+      "productBenefitLabel": "freinage",
+      "productBenefitValue": "Étriers 4 pistons avec disques de 203 mm à l'avant et 180 mm à l'arrière."
+    },
+    {
+      "productBenefitLabel": "pilotage",
+      "productBenefitValue": "Angle de direction de 65°, potence courte et tige de selle télescopique."
+    }
+  ],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "Type de vélo",
+      "structurationValueLabel": "VTT tout suspendu All Mountain"
+    },
+    {
+      "structurationTypeLabel": "Taille de roue",
+      "structurationValueLabel": "29 pouces"
+    },
+    {
+      "structurationTypeLabel": "Suspension",
+      "structurationValueLabel": "tout suspendu"
+    },
+    {
+      "structurationTypeLabel": "Débattement avant",
+      "structurationValueLabel": "140 mm, fourche RockShox Psylo Gold RCN (plongeurs 35 mm)"
+    },
+    {
+      "structurationTypeLabel": "Débattement arrière",
+      "structurationValueLabel": "130 mm, amortisseur RockShox Deluxe Select"
+    },
+    {
+      "structurationTypeLabel": "Matière du cadre de vélo",
+      "structurationValueLabel": "aluminium"
+    },
+    {
+      "structurationTypeLabel": "Angle de direction",
+      "structurationValueLabel": "65°"
+    },
+    {
+      "structurationTypeLabel": "Tige de selle",
+      "structurationValueLabel": "télescopique Rockrider Dropper, 120 à 170 mm selon la taille"
+    },
+    {
+      "structurationTypeLabel": "Nombre de vitesses",
+      "structurationValueLabel": "1 x 11 (Tektro 11 vitesses, plateau Prowheel 30 dents, cassette 11-50)"
+    },
+    {
+      "structurationTypeLabel": "Type de freins",
+      "structurationValueLabel": "freins à disque hydrauliques TRP Slate Evo 4 pistons"
+    },
+    {
+      "structurationTypeLabel": "Taille des disques",
+      "structurationValueLabel": "203 mm à l'avant, 180 mm à l'arrière"
+    },
+    {
+      "structurationTypeLabel": "Pneus",
+      "structurationValueLabel": "Rockrider Grip 100, 29 x 2,4"
+    },
+    {
+      "structurationTypeLabel": "Poids (en kg)",
+      "structurationValueLabel": "16,3 kg"
+    },
+    {
+      "structurationTypeLabel": "Charge maximale",
+      "structurationValueLabel": "100 kg"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "vélo tout terrain"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "name": "VTT All Mountain"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "26461576-af4f-5580-acdb-47fa3fe92aea",
+      "webLabel": "VTT tout suspendu All Mountain FEEL 700 S vert vert",
+      "colors": [
+        {
+          "colorLabel": "vert",
+          "colorHexa": "#3f6b45"
+        }
+      ],
+      "availableOnline": true,
+      "sellableOnline": true,
+      "medias": {
+        "images": {
+          "product": [],
+          "context": []
+        }
+      },
+      "skus": [
+        {
+          "skuId": "f396054a-04fc-5ca7-aa78-a6b594e551b6",
+          "skuCode": "vtt-feel700s-1",
+          "size": "S",
+          "sizeValueLabel": "S",
+          "sizeValueSortOrder": "100",
+          "price": 1599.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        },
+        {
+          "skuId": "b0986d0f-6ff2-5402-8c2f-e873619bfc1c",
+          "skuCode": "vtt-feel700s-2",
+          "size": "M",
+          "sizeValueLabel": "M",
+          "sizeValueSortOrder": "110",
+          "price": 1599.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        },
+        {
+          "skuId": "b056e22f-e200-5d22-880b-af4f0afacbba",
+          "skuCode": "vtt-feel700s-3",
+          "size": "L",
+          "sizeValueLabel": "L",
+          "sizeValueSortOrder": "120",
+          "price": 1599.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        },
+        {
+          "skuId": "ecfddc03-7c89-549d-baba-63913be89781",
+          "skuCode": "vtt-feel700s-4",
+          "size": "XL",
+          "sizeValueLabel": "XL",
+          "sizeValueSortOrder": "130",
+          "price": 1599.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        }
+      ]
+    }
+  ],
+  "x_source": {
+    "retrieved": "2026-12-04",
+    "sources": [
+      {
+        "title": "Decathlon Malta – All-Mountain Feel 700 S Full Suspension Mountain Bike – Green (€1,599.99, 4,7/5, 25 avis)",
+        "url": "https://www.decathlon.mt/p/342744-529071-all-mountain-feel-700-s-full-suspension-mountain-bike-green.html"
+      },
+      {
+        "title": "Roulez Jeunesse – Decathlon Rockrider FEEL 700S (fiche technique)",
+        "url": "https://shop.roulezjeunesse.com/products/decathlon-rockrider-feel-700s"
+      },
+      {
+        "title": "Decathlon Belgique – FEEL 700 S vert",
+        "url": "https://www.decathlon.be/fr/r/velo-vtt-tout-suspendu-all-mountain-feel-700-s-vert/342744/c261m8767055"
+      }
+    ],
+    "caveats": [
+      "Prix et note relevés sur decathlon.mt.",
+      "Fiche technique détaillée relevée chez un revendeur (Roulez Jeunesse) : à confirmer sur decathlon.fr."
+    ],
+    "color_hex_is_approximation": true,
+    "stock": "simulated"
+  },
+  "x_3d": {
+    "kind": "mtb_full",
+    "wheel": "29",
+    "fork_travel_mm": 140,
+    "rear_travel_mm": 130,
+    "brakes": "disc",
+    "rotor_front_mm": 203,
+    "rotor_rear_mm": 180,
+    "bar": "flat",
+    "chainrings": 1,
+    "dropper": true
+  },
+  "communicationWeight": "16.3 kg",
+  "reviews": {
+    "notation": 4.7,
+    "count": 25
+  }
+}

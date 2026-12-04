@@ -1,0 +1,125 @@
+{
+  "supermodelId": "chaussettes-hike100",
+  "webLabel": "Chaussettes de randonnée hautes (2 paires) adulte, Hike 100",
+  "brandLabel": "QUECHUA",
+  "natureLabel": "chaussettes de randonnée",
+  "catchline": "Chaussettes de randonnée hautes, vendues par 2 paires.",
+  "designedFor": "La randonnée.",
+  "description": "<p>La randonnée.</p>",
+  "availableOnline": true,
+  "sellableOnline": true,
+  "productBenefits": [],
+  "structurationValues": [
+    {
+      "structurationTypeLabel": "Type",
+      "structurationValueLabel": "chaussettes de randonnée"
+    },
+    {
+      "structurationTypeLabel": "Hauteur",
+      "structurationValueLabel": "hautes"
+    },
+    {
+      "structurationTypeLabel": "Conditionnement",
+      "structurationValueLabel": "2 paires"
+    }
+  ],
+  "sports": [
+    {
+      "sportLabel": "randonnée"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "name": "randonnée"
+    }
+  ],
+  "models": [
+    {
+      "modelId": "19700bdc-7076-5158-9475-6cb9274cd400",
+      "webLabel": "Chaussettes de randonnée hautes (2 paires) adulte, Hike 100 noir",
+      "colors": [
+        {
+          "colorLabel": "noir",
+          "colorHexa": "#1c1c1e"
+        }
+      ],
+      "availableOnline": true,
+      "sellableOnline": true,
+      "medias": {
+        "images": {
+          "product": [],
+          "context": []
+        }
+      },
+      "skus": [
+        {
+          "skuId": "96d6bda8-e07e-5814-840a-6402eda2e200",
+          "skuCode": "chaussettes-hike100-1",
+          "size": "Taille unique",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "100",
+          "price": 9.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        }
+      ]
+    },
+    {
+      "modelId": "19700bdc-7076-5158-9475-6cb9274cd401",
+      "webLabel": "Chaussettes de randonnée hautes (2 paires) adulte, Hike 100 bleu",
+      "colors": [
+        {
+          "colorLabel": "bleu",
+          "colorHexa": "#2f5fb3"
+        }
+      ],
+      "availableOnline": true,
+      "sellableOnline": true,
+      "medias": {
+        "images": {
+          "product": [],
+          "context": []
+        }
+      },
+      "skus": [
+        {
+          "skuId": "96d6bda8-e07e-5814-840a-6402eda2e201",
+          "skuCode": "chaussettes-hike100-2",
+          "size": "Taille unique",
+          "sizeValueLabel": "Taille unique",
+          "sizeValueSortOrder": "100",
+          "price": 9.99,
+          "currency": "EUR",
+          "availability": true,
+          "availableOnline": true,
+          "onlineAvailability": true,
+          "sellableOnline": true,
+          "isSkuAvailable": true
+        }
+      ]
+    }
+  ],
+  "x_source": {
+    "retrieved": "2026-12-04",
+    "sources": [
+      {
+        "title": "Decathlon.fr – Chaussettes hautes femme (Hike 100 noir, 9,99 €, 4,7/5, 4 683 avis, 2 couleurs)",
+        "url": "https://www.decathlon.fr/femme/chaussettes-ski-chaudes"
+      }
+    ],
+    "caveats": [
+      "Tailles non relevées : taille unique et stock simulés pour le prototype.",
+      "Prix et avis relevés sur les listings publics cités : ils peuvent différer sur decathlon.fr."
+    ],
+    "color_hex_is_approximation": true,
+    "stock": "simulated"
+  },
+  "reviews": {
+    "notation": 4.7,
+    "count": 4683
+  }
+}

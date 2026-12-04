@@ -286,5 +286,48 @@
     },
     "created_at": "2026-08-17T18:00:00+00:00",
     "updated_at": "2026-08-17T18:00:00+00:00"
+  },
+  {
+    "first_name": "Smoke",
+    "last_name": "Test",
+    "email": "smoke-1796345263@example.com",
+    "preferred_language": "fr",
+    "experience_level": "expert",
+    "sport": "cycling",
+    "goals": [
+      "bikepacking"
+    ],
+    "interests": [],
+    "accessibility": {
+      "simplified_reading": false,
+      "audio_descriptions": false,
+      "text_scale": "default"
+    },
+    "id": "7bd16f3403774a57b38ebb9bbf8ec2d8",
+    "created_at": "2026-12-04T00:47:43.745848+00:00",
+    "updated_at": "2026-12-04T00:47:43.745848+00:00"
+  },
+  {
+    "first_name": "ahmed",
+    "last_name": "kammoun",
+    "email": "kammoun454@gmail.com",
+    "preferred_language": "fr",
+    "experience_level": null,
+    "sport": "cycling",
+    "goals": [
+      "adventure",
+      "bikepacking"
+    ],
+    "interests": [
+      "cycling"
+    ],
+    "accessibility": {
+      "simplified_reading": true,
+      "audio_descriptions": false,
+      "text_scale": "default"
+    },
+    "id": "93244b59ea6a4955b8a011d114d2a761",
+    "created_at": "2026-12-04T00:51:56.205300+00:00",
+    "updated_at": "2026-12-04T00:51:56.205300+00:00"
   }
 ]

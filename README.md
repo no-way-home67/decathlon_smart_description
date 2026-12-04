@@ -24,15 +24,16 @@ This repository is a small monorepo. The React application lives in `apps/web`; 
 
 The data files are:
 
-- `data/products/chaussettes.json` and `data/products/velo.json`: the two source product catalogs.
+- `data/products/chaussettes.json` and `data/products/velo.json`: the two source product catalogs provided for the challenge.
+- `data/products/vtt-st530.json`, `vtt-feel700s.json`, `route-edr-af-105.json`, `ville-elops520.json`, `vtc-riverside500.json`: extra Decathlon bikes added as the challenge allows, written from cited public pages (see `x_source` in each file and `apps/api/scripts/build_bike_catalogue.py`). Prices come from the cited page and may differ on decathlon.fr; colour hex codes are approximations; stock is simulated.
 - `data/users.json`: 12 fictional user profiles.
-- `data/reviews.json`: 14 illustrative reviews.
+- `data/reviews.json`: 74 illustrative reviews (ids `seed-review-*` and `demo-review-*`, all `verified_purchase: false`).
 - `data/orders.json`: 12 sample order records.
 - `data/carts.json`: 12 sample carts.
 
 Sample user emails use the reserved `example.com` domain. Sample order and cart prices, currencies, and SKU references are derived from the supplied product catalogs. Docker Compose mounts `data/` read/write, so API changes persist in these files.
 
-Authentication, real payment processing, and AI integrations are not implemented. Do not use this challenge prototype to store real personal or payment data.
+Authentication and real payment processing are not implemented. The AI engine (`apps/api/app/services/ai_engine`) is optional: without an LLM key it uses deterministic templates. Do not use this challenge prototype to store real personal or payment data.
 
 ## 🛠️ Tech Stack
 
@@ -108,7 +109,7 @@ Run the frontend separately with `npm ci` and `npm run dev` from the repository 
 
 ## ⚙️ Environment Variables
 
-No environment variables are required. The API resolves `data/` relative to the repository root; Docker Compose mounts that directory into the API container.
+No environment variables are required. Optional, for LLM-written descriptions: `LLM_PROVIDER=groq` and `LLM_API_KEY` (set them in your shell or host settings; never commit them; `.env` is git-ignored). The API resolves `data/` relative to the repository root; Docker Compose mounts that directory into the API container.
 
 ## 🧪 Running Tests
 
