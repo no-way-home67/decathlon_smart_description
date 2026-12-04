@@ -1,0 +1,33 @@
+services:
+  - type: web
+    name: nwh-smart-description-api
+    runtime: python
+    plan: free
+    region: frankfurt
+    branch: ai-engine
+    buildCommand: pip install ./apps/api
+    startCommand: python -m uvicorn app.main:app --app-dir apps/api --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.5
+      - key: WEB_ORIGIN
+        value: https://nwh-smart-description.onrender.com
+      - key: LLM_PROVIDER
+        value: groq
+      - key: LLM_API_KEY
+        sync: false
+
+  - type: web
+    name: nwh-smart-description
+    runtime: static
+    branch: ai-engine
+    buildCommand: cd apps/smart-web && npm ci && npm run build
+    staticPublishPath: ./apps/smart-web/dist
+    envVars:
+      - key: VITE_API_BASE_URL
+        value: https://nwh-smart-description-api.onrender.com
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
