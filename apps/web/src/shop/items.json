@@ -1,0 +1,164 @@
+[
+  {
+    "id": "bike",
+    "wear": null,
+    "name": "Vélo gravel SRAM Apex 1x12v, GRVL AF Beige",
+    "brand": "VAN RYSEL",
+    "price": 1149.99,
+    "previous": 1349.99,
+    "discount": 14,
+    "rating": 4.46,
+    "reviews": 137,
+    "images": [
+      "https://contents.mediadecathlon.com/p2833332/k$59cd136a58efffe050be170c2b7f0cf5/picture.jpg",
+      "https://contents.mediadecathlon.com/p2833331/k$f5ef35addde65d7de48ad00880ffde2c/picture.jpg",
+      "https://contents.mediadecathlon.com/p2877357/k$67b380a41bedc86ce3468a57332bdad8/picture.jpg",
+      "https://contents.mediadecathlon.com/p2833329/k$b3389eb6940f293fbe4f558634065153/picture.jpg",
+      "https://contents.mediadecathlon.com/p3128415/k$acad58452ff7993d0b80a89396776f54/picture.jpg",
+      "https://contents.mediadecathlon.com/p3128416/k$e3920a65b7a24b971a573a2446cbd9d8/picture.jpg"
+    ],
+    "description": "En quête de liberté et de nature? Sa transmission SRAM Apex mécanique 12 vitesses, ses pneus en 45mm de large et ses freins à disques hydrauliques vous porteront hors des sentiers battus en sécurité. Notre nouvelle gamme de vélos gravel avec cadre aluminium a été conçue pour vous apporter un maximum de confort et de plaisir pour vos sorties régulières.",
+    "benefits": [
+      "Transmission SRAM Apex 12 vitesses, mono-plateau 40 dents, cassette 11-44",
+      "Freins à disque hydrauliques SRAM Apex D1, disques de 160 mm",
+      "Roues aluminium, pneus Hutchinson Touareg 700×45, tubeless ready",
+      "Cadre aluminium et fourche carbone : 10,88 kg en taille M"
+    ],
+    "url": "https://www.decathlon.fr/p/velo-gravel-sram-apex-1x12v-grvl-af-beige/342976/c296m8766974",
+    "source": "JSON du défi",
+    "crumbs": [
+      "Sports",
+      "Cyclisme",
+      "Vélos gravel"
+    ],
+    "colorLabel": "beige crème",
+    "colorHex": "#DECDBB",
+    "sizes": [
+      [
+        "XS",
+        "154 – 165 cm"
+      ],
+      [
+        "S",
+        "165 – 173 cm"
+      ],
+      [
+        "M",
+        "173 – 180 cm"
+      ],
+      [
+        "L",
+        "180 – 188 cm"
+      ],
+      [
+        "XL",
+        "188 – 200 cm"
+      ]
+    ],
+    "specs": [
+      [
+        "Cadre",
+        "Aluminium 6061 double épaisseur, 1 870 g (taille M)"
+      ],
+      [
+        "Fourche",
+        "Carbone, pivot aluminium, 3 inserts latéraux"
+      ],
+      [
+        "Transmission",
+        "SRAM Apex 1×12 : pédalier DUB Wide 40 dents, cassette XPLR 11-44, dérailleur XPLR D1"
+      ],
+      [
+        "Freins",
+        "Hydrauliques SRAM Apex D1 Flatmount, disques SRAM Paceline 160 mm Centerlock"
+      ],
+      [
+        "Roues",
+        "Jantes aluminium 6069, 28 rayons, axes traversants 12 mm, tubeless ready"
+      ],
+      [
+        "Pneus",
+        "Hutchinson Touareg 700×45 (590 g), de 2,5 à 3,5 bar"
+      ],
+      [
+        "Cintre / potence",
+        "Aluminium 6061 T6, Ø 31,8 mm, flare 16°, reach 70 mm, drop 130 mm"
+      ],
+      [
+        "Selle / tige",
+        "Decathlon Confort 30° (155 × 250 mm) / aluminium Ø 27,2 mm"
+      ],
+      [
+        "Poids",
+        "10,88 kg en taille M (XS 10,50 kg · XL 10,98 kg)"
+      ],
+      [
+        "Charge maximale",
+        "110 kg (utilisateur + chargement)"
+      ],
+      [
+        "Garantie",
+        "À vie pour le cadre, 5 ans pour la fourche carbone, 2 ans pour la peinture et les composants"
+      ],
+      [
+        "Livré avec",
+        "Pédales plates, 2 cales de frein, sonnette, éclairage avant et arrière, clé dynamométrique, graisse pour tige de selle"
+      ]
+    ]
+  },
+  {
+    "id": "socks",
+    "wear": "socks",
+    "wearColor": "#1b1b1f",
+    "name": "Chaussettes de sport hautes lot de 3, RS 100 noir",
+    "brand": "DECATHLON",
+    "price": 3.99,
+    "rating": 4.8,
+    "reviews": 7071,
+    "description": "Chaussettes de sport hautes à majorité coton, vendues en lot de 3 paires. Talon et pointe renforcés pour plus de résistance, renforts bouclettes sur les zones de frottement pour limiter les irritations, et bonne élasticité grâce à l'élasthanne pour épouser le pied.",
+    "benefits": [
+      "Résistance au frottement : talon et pointe renforcés",
+      "Limitation des irritations : renforts bouclettes, confort du coton",
+      "Maintien : chaussette formée pour épouser le pied"
+    ],
+    "images": [
+      "https://contents.mediadecathlon.com/p3061813/k$7a76e90bdc221cbf07d7ff142c671258/picture.jpg",
+      "https://contents.mediadecathlon.com/p3061753/k$337c55202eef5213970d0dc3e895112f/picture.jpg",
+      "https://contents.mediadecathlon.com/p3061887/k$bfe72e902f8593a206c497919e289ce5/picture.jpg",
+      "https://contents.mediadecathlon.com/p3061809/k$04d8a68b7bcbf2365779a9ed5a5ee4f6/picture.jpg",
+      "https://contents.mediadecathlon.com/p3061875/k$ad500a75bd627d3f186d55f5544e8529/picture.jpg",
+      "https://contents.mediadecathlon.com/p3061757/k$af295223c52d5903e661189712e201d4/picture.jpg"
+    ],
+    "url": "https://www.decathlon.fr/p/chaussettes-de-sport-hautes-lot-de-3-rs-100-noir/300219/c382m8795951",
+    "source": "decathlon.fr (2026-12-04)",
+    "crumbs": [
+      "Sports",
+      "Chaussettes",
+      "Chaussettes de sport hautes"
+    ],
+    "colorLabel": "noir",
+    "colorHex": "#1b1b1f",
+    "specs": [
+      [
+        "Composition",
+        "79 % coton, 18 % polyester, 2 % polyamide, 1 % élasthanne"
+      ],
+      [
+        "Conditionnement",
+        "Lot de 3 paires (1,33 € la paire)"
+      ],
+      [
+        "Renforts",
+        "Talon et pointe renforcés, bouclettes sur les zones de frottement"
+      ],
+      [
+        "Maintien",
+        "Chaussette formée pour épouser le pied, élasthanne pour l'élasticité"
+      ],
+      [
+        "Garantie",
+        "1 an"
+      ]
+    ]
+  }
+]
